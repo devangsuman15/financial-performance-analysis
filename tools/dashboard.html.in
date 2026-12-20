@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Financial performance | Devang Suman</title>
+<style>
+*{box-sizing:border-box}body{--ink:#132f42;--teal:#006e68;--light:#586f7c;--rule:#dce5e9;--bad:#ac412f;--good:#007269;color:var(--ink);background:#f1f5f6;font:14px Arial,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main,nav{max-width:1260px;margin:auto;padding:0 30px}header{background:#122e41;color:#fff}nav,.controls,.intro,.heading,.flex{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{min-height:59px;padding-block:14px}nav b,.small, th, label,.kicker{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:1.1px}nav b{letter-spacing:1.7px}nav span{color:#bdd4dd;font-size:13px}.mark{display:inline-block;margin-right:12px;background:linear-gradient(to right,#5dc8bd 29%,transparent 29% 36%,#5dc8bd 36% 64%,transparent 64% 71%,#5dc8bd 71%);clip-path:polygon(0 45%,36% 45%,36% 25%,71% 25%,71% 0,100% 0,100% 100%,0 100%);width:21px;height:17px;vertical-align:bottom}
+.intro{padding:28px 0 22px}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1.25px;line-height:1.2;margin-bottom:7px}p,footer{color:var(--light);line-height:1.5}h2{font-size:17px;letter-spacing:-.35px}label,.kicker{display:block;color:var(--light);margin-bottom:6px}.controls{gap:10px;align-items:flex-end}button,select{border:1px solid #cbdadd;border-radius:6px;color:var(--ink);background:white;padding:9px 13px;font:600 13px Arial,sans-serif;cursor:pointer}select{min-width:112px}button:hover,select:hover{border-color:var(--teal)}button:focus-visible,select:focus-visible{outline:3px solid #d38c36}button.on{background:var(--ink);color:white;border-color:var(--ink)}
+.cards,.panels,.lower{display:grid;gap:15px;margin-bottom:15px}.cards{grid-template-columns:repeat(4,1fr)}.panels{grid-template-columns:1.55fr 1fr}.lower{grid-template-columns:1.4fr 1fr}section,article{border:1px solid var(--rule);border-radius:11px;background:white;min-width:0;padding:20px 21px}article{padding:17px 20px}article b{display:block;font-size:29px;letter-spacing:-.85px;margin:8px 0}article:nth-child(3){background:var(--ink);border-color:var(--ink);color:white}article:nth-child(3) .kicker{color:#b4dad7}article:nth-child(3) .neg{color:#ffbba9}article:nth-child(3) .pos{color:#7ce3c7}
+.neg{color:var(--bad)}.pos{color:var(--good)}.delta{font-size:13px;font-weight:600}.legend{display:flex;align-items:center;gap:16px;font-size:12px;color:var(--light);margin:12px 0 3px}.legend span:before{content:"";display:inline-block;width:19px;border-top:3px solid var(--teal);margin-right:6px;vertical-align:middle}.legend span+span:before{border-top:2px dashed #8c6d42}
+.switch{display:flex;gap:4px}.switch button{padding:6px 9px;font-size:12px}.small{color:var(--light);letter-spacing:.7px}#graph{display:block;width:100%;overflow:visible}#graph text{font:12px Arial;fill:#506877}#graph circle:hover{r:6;stroke:white;stroke-width:2}.note{font-size:13px;margin-top:10px}.bars{margin:18px 0 9px}.pair{display:grid;grid-template-columns:80px 1fr 78px;align-items:center;height:31px;font-size:13px}.track{height:100%;position:relative;background:linear-gradient(to right,transparent calc(50% - .5px),#b7c7cd calc(50% - .5px) calc(50% + .5px), transparent calc(50% + .5px))}.bar{height:11px;border-radius:2px;position:absolute;top:10px}.pair b{text-align:right}.endrow{border-top:1px solid var(--rule);padding-top:13px;font-size:14px}table{border-collapse:collapse;width:100%;text-align:right;font-size:13px;white-space:nowrap}td,th{padding:11px 7px;border-bottom:1px solid #e6edef}th{font-size:10px;color:var(--light);letter-spacing:.6px}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:bold}tr.selected,tr:last-child.total{background:#e8f4f1}.pick{text-align:left;padding:0;background:none;border:0;color:#06635e}.pick:hover{text-decoration:underline}.scroll{overflow:auto;margin-top:10px}.outlook{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.outlook strong{font-size:21px;display:block;margin-top:7px}.pill{border-top:1px solid var(--rule);padding-top:13px;margin:10px 0 0}footer{font-size:12px;padding:3px 0 22px}.analysis{background:#e8f5f1;color:#145851;font-size:13px;padding:11px 13px;border-radius:6px;line-height:1.5}.sub{font-size:12px;margin-top:6px}.small.light{font-weight:400}
+@media(max-width:940px){.panels,.lower{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}main,nav{padding-left:18px;padding-right:18px}.intro{padding:20px 0}}
+@media(max-width:540px){main,nav{padding-inline:12px}section,article{padding:14px 12px}.cards,.panels,.lower{gap:9px;margin-bottom:9px}.cards b{font-size:22px}.delta{font-size:11px}.controls{gap:7px}select,button{min-width:0;padding:8px;font-size:12px}h2{font-size:16px}.pair{font-size:12px}.outlook strong{font-size:17px}.kicker,label{letter-spacing:.4px;font-size:10px}.legend{font-size:11px}#graph text{font-size:15px}}
+@media print{body{background:white}main{max-width:100%;padding:0}.panels,.lower{grid-template-columns:1.35fr 1fr}.cards{grid-template-columns:repeat(4,1fr)}.cards b{font-size:20px}section,article{break-inside:avoid;padding:12px}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}button#reset{display:none}@page{size:A3 landscape;margin:12mm}}
+</style></head>
+<body><header><nav><b><i class="mark"></i>Devang Suman &nbsp; / &nbsp; FP&amp;A</b><span>Simulated manufacturer &nbsp; · &nbsp; India &nbsp; · &nbsp; INR</span></nav></header>
+<main>
+<div class="intro"><div><h1>Financial performance</h1><p id="subheading"></p></div>
+<div class="controls"><div><label for="fy">Fiscal year</label><select id="fy"><option>FY2026</option><option>FY2025</option><option>FY2024</option></select></div>
+<div><label for="dept">Department</label><select id="dept"><option value="All">All departments</option><option>Transformers</option><option>Switchgear</option><option>Panels</option><option>Services</option></select></div>
+<button id="reset">Reset</button></div></div>
+<div class="cards" id="metrics" aria-live="polite"></div>
+<div class="panels">
+<section><div class="heading"><h2>Monthly performance</h2><div class="switch" id="switch"></div></div>
+<div class="legend"><span>Actual</span><span>Budget</span> ₹ lakh</div>
+<svg id="graph" viewBox="0 0 620 210" role="img" aria-label="Monthly actual and budget amounts"></svg><p class="note" id="low"></p></section>
+<section><div class="heading"><h2>What changed EBITDA?</h2><span class="small">₹ lakh</span></div><p class="sub">Positive amounts improve profit. Higher costs reduce it.</p><div class="bars" id="bridge"></div><div class="endrow flex" id="bridgeTotal"></div></section>
+</div>
+<div class="lower"><section><div class="heading"><h2>Departments against plan</h2><span class="small">All teams &nbsp; / &nbsp; ₹ lakh</span></div>
+<div class="scroll"><table><thead><tr><th>Department</th><th>Sales gap</th><th>Cost impact</th><th>Margin</th><th>EBITDA gap</th></tr></thead><tbody id="body"></tbody></table></div>
+<p class="sub">Select a department name to filter the analysis. Choose Company to clear.</p></section>
+<section><div class="heading"><h2>FY2027 forecast</h2><select id="scenario" aria-label="Forecast case"><option>Base</option><option>Downside</option><option>Upside</option></select></div>
+<div id="outlook" class="outlook"></div><div id="forecastNote" class="analysis"></div><p id="drivers" class="sub pill"></p></section></div>
+<footer>April–March financial years. EBITDA excludes depreciation, amortisation, interest and taxes. All figures come from the embedded simulation. Hover over a point to compare monthly values.</footer>
+</main>
+<script>
+const ledger=__ROWS__,rates=__DRIVERS__;
+const $=id=>document.getElementById(id);
+const months="Apr May Jun Jul Aug Sep Oct Nov Dec Jan Feb Mar".split(' '),accounts=['Net sales','Materials','Payroll','Freight','Energy','Overheads'];
+const teams=['Transformers','Switchgear','Panels','Services'];
+const pc=x=>(100*x).toFixed(1)+'%',sign=x=>x>0?'+':x<0?'−':'',tone=x=>x>0?'pos':x<0?'neg':'',lakh=x=>sign(x)+(Math.abs(x)/1e5).toFixed(2),cr=x=>(x<0?'−':'')+'₹'+(Math.abs(x)/1e7).toFixed(2)+' cr';
+function select(y,d='All'){return ledger.filter(r=>r[0]===y && (d==='All'||r[2]===d))}
+function sum(rows,which,scenario){
+ let a=[0,0,0,0,0,0];
+ for (let r of rows) a[r[3]]+=r[which]*(scenario?1+rates[scenario][r[3]]:1);
+ const revenue=a[0],expenses=a.slice(1).reduce((s,x)=>s+x,0),ebitda=revenue-expenses;
+ return {Revenue:revenue,Expenses:expenses,EBITDA:ebitda,Margin:ebitda/revenue,a}
+}
+let metric='EBITDA';
+function draw(){
+ const fy=$('fy').value,d=$('dept').value,s=$('scenario').value,selection=select(fy,d),a=sum(selection,5),b=sum(selection,4),year=+fy.slice(-4);
+ $('subheading').textContent='April '+(year-1)+' to March '+year+'  /  Actuals against budget';
+ $('metrics').innerHTML=['Revenue','Expenses','EBITDA','Margin'].map(k=>{
+ const rate=k==='Margin',dif=a[k]-b[k],effect=k==='Expenses'?-dif:dif;
+ const delta=rate?sign(dif)+(100*Math.abs(dif)).toFixed(2)+' pts vs plan':pc(Math.abs(dif/b[k]))+(dif>0?' over plan':' below plan');
+ return '<article><span class="kicker">'+(rate?'EBITDA margin':k)+'</span><b>'+(rate?pc(a[k]):cr(a[k]))+'</b><span class="delta '+tone(effect)+'">'+delta+'</span></article>'
+ }).join('');
+ $('switch').innerHTML=['EBITDA','Revenue','Expenses'].map(k=>'<button data-m="'+k+'" aria-pressed="'+(k===metric)+'" class="'+(k===metric?'on':'')+'">'+k+'</button>').join('');
+ const trend=months.map((m,i)=>{let rows=selection.filter(r=>r[1]===i+1);return [sum(rows,5)[metric]/1e5,sum(rows,4)[metric]/1e5]});
+ const maxi=Math.max(...trend.flat()),raw=maxi/4,base=Math.pow(10,Math.floor(Math.log10(raw))),step=[1,1.25,1.5,2,2.5,3,4,5,6,8,10].map(x=>x*base).find(x=>x>=raw),min=Math.min(0,Math.floor(Math.min(...trend.flat())/step)*step),max=step*4;
+ const X=i=>43+i*50.65,Y=v=>180-160*(v-min)/(max-min);
+ let svg='';
+ for(let k=min;k<=max+.0001;k+=step){let y=Y(k);svg+='<path d="M40 '+y+'H608" stroke="#e1e9ec"/><text x="32" y="'+(y+4)+'" text-anchor="end">'+(+k.toFixed(2))+'</text>'}
+ for(let j of [1,0])svg+='<polyline fill="none" stroke="'+(j?'#8c6d42':'#016963')+'" stroke-width="'+(j?2:3)+'" '+(j?'stroke-dasharray="6 5"':'')+' points="'+trend.map((r,i)=>X(i)+','+Y(r[j])).join(' ')+'"/>';
+ let worst=0,loss=-Infinity;
+ trend.forEach(([v,b],i)=>{let gap=(metric==='Expenses'?v-b:b-v);if(gap>loss){worst=i;loss=gap}
+ svg+='<circle fill="#006e68" cx="'+X(i)+'" cy="'+Y(v)+'" r="3.8"><title>'+months[i]+'   Actual ₹'+v.toFixed(2)+' lakh, budget ₹'+b.toFixed(2)+' lakh</title></circle><text x="'+X(i)+'" text-anchor="middle" y="202">'+months[i]+'</text>'});
+ $('graph').innerHTML=svg;
+ $('low').textContent=loss>0?months[worst]+' had the largest adverse gap at ₹'+loss.toFixed(2)+' lakh.':'Every month met or beat its budget.';
+ const impact=a.a.map((x,i)=>(x-b.a[i])*(i?-1:1)),biggest=Math.max(...impact.map(Math.abs));
+ $('bridge').innerHTML=impact.map((v,i)=>'<div class="pair"><span>'+accounts[i]+'</span><span class="track"><i class="bar" style="background:'+(v<0?'#c8583e':'#0b8073')+';'+(v<0?'right':'left')+':50%;width:'+Math.abs(v)/biggest*50+'%"></i></span><b class="'+tone(v)+'">'+lakh(v)+'</b></div>').join('');
+ $('bridgeTotal').innerHTML='<b>EBITDA gap</b><b class="'+tone(a.EBITDA-b.EBITDA)+'">'+lakh(a.EBITDA-b.EBITDA)+' lakh</b>';
+ $('body').innerHTML=[...teams,'All'].map(t=>{let r=select(fy,t),c=sum(r,5),p=sum(r,4);let cell=v=>'<td class="'+tone(v)+'">'+lakh(v)+'</td>';
+ return '<tr class="'+(t==='All'?'total ': '')+(d===t?'selected':'')+'"><td><button class="pick" data-d="'+t+'">'+(t==='All'?'Company':t)+'</button></td>'+cell(c.Revenue-p.Revenue)+cell(p.Expenses-c.Expenses)+'<td>'+pc(c.Margin)+'</td>'+cell(c.EBITDA-p.EBITDA)+'</tr>'}).join('');
+ let hist=select('FY2026',d),pre=sum(hist,5),f=sum(hist,5,s);
+ $('outlook').innerHTML=['Revenue','EBITDA','Margin'].map(k=>'<div><span class="kicker">'+k+'</span><strong>'+(k==='Margin'?pc(f[k]):cr(f[k]))+'</strong></div>').join('');
+ let v=f.EBITDA-pre.EBITDA;
+ $('forecastNote').textContent=s+' EBITDA is '+cr(Math.abs(v))+(v<0?' below ':' above ')+'FY2026 for '+(d==='All'?'the company':d)+'. The forecast uses FY2026 as its baseline for every year selection.';
+ $('drivers').textContent='Growth assumptions   /   '+accounts.map((k,i)=>k+' '+Math.round(rates[s][i]*100)+'%').join(', ')+'.';
+}
+for(let id of ['fy','dept','scenario'])$(id).onchange=draw;
+$('switch').onclick=e=>{if(e.target.dataset.m){metric=e.target.dataset.m;draw()}};
+$('body').onclick=e=>{if(e.target.dataset.d){$('dept').value=e.target.dataset.d;draw()}};
+$('reset').onclick=()=>{['fy','dept','scenario'].forEach(i=>$(i).selectedIndex=0);metric='EBITDA';draw()};
+draw();
+</script></body></html>

@@ -1,0 +1,14 @@
+// Run in DAX Query View after refresh.
+EVALUATE
+SUMMARIZECOLUMNS(
+    Periods[FY],
+    "Rows", [Rows loaded], "Sales", [Revenue], "Spend", [Expenses],
+    "Actual EBITDA", [EBITDA], "Budget EBITDA", [Budget EBITDA],
+    "Gap", [EBITDA gap], "Bridge check", [Bridge residual])
+ORDER BY Periods[FY]
+
+EVALUATE
+SUMMARIZECOLUMNS(
+    Outlook[Scenario], "Revenue", [FY27 sales], "Cost", [FY27 cost],
+    "EBITDA", [FY27 EBITDA], "Margin", [FY27 margin])
+ORDER BY Outlook[Scenario]

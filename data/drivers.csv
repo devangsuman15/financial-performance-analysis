@@ -1,0 +1,19 @@
+Case,Account,Growth
+Base,Net sales,0.09
+Base,Materials,0.08
+Base,Payroll,0.07
+Base,Freight,0.06
+Base,Energy,0.06
+Base,Overheads,0.05
+Downside,Net sales,0.02
+Downside,Materials,0.06
+Downside,Payroll,0.07
+Downside,Freight,0.08
+Downside,Energy,0.09
+Downside,Overheads,0.06
+Upside,Net sales,0.14
+Upside,Materials,0.11
+Upside,Payroll,0.08
+Upside,Freight,0.09
+Upside,Energy,0.07
+Upside,Overheads,0.06

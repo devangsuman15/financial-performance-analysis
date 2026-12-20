@@ -1,0 +1,14 @@
+Revenue := CALCULATE(SUM(FinanceData[Actual]), FinanceData[Type] = "Revenue")
+Sales Plan := CALCULATE(SUM(FinanceData[Budget]), FinanceData[Type] = "Revenue")
+Expenses := CALCULATE(SUM(FinanceData[Actual]), FinanceData[Type] = "Expense")
+Cost Plan := CALCULATE(SUM(FinanceData[Budget]), FinanceData[Type] = "Expense")
+EBITDA := [Revenue] - [Expenses]
+Budget EBITDA := [Sales Plan] - [Cost Plan]
+EBITDA Gap := [EBITDA] - [Budget EBITDA]
+EBITDA Gap % := DIVIDE([EBITDA Gap], [Budget EBITDA])
+EBITDA Margin % := DIVIDE([EBITDA], [Revenue])
+Sales Gap := [Revenue] - [Sales Plan]
+Overrun := [Expenses] - [Cost Plan]
+Profit Impact := SUM(FinanceData[Impact])
+Bridge Residual := [EBITDA Gap] - [Profit Impact]
+

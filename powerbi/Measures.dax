@@ -1,0 +1,79 @@
+// Measure catalogue. Create each measure on the named table.
+
+// Ledger
+Revenue = CALCULATE(SUM(Ledger[Actual]), Ledger[Type] = "Revenue")
+
+// Ledger
+Revenue budget = CALCULATE(SUM(Ledger[Budget]), Ledger[Type] = "Revenue")
+
+// Ledger
+Expenses = CALCULATE(SUM(Ledger[Actual]), Ledger[Type] = "Expense")
+
+// Ledger
+Expense budget = CALCULATE(SUM(Ledger[Budget]), Ledger[Type] = "Expense")
+
+// Ledger
+EBITDA = [Revenue] - [Expenses]
+
+// Ledger
+Budget EBITDA = [Revenue budget] - [Expense budget]
+
+// Ledger
+EBITDA gap = [EBITDA] - [Budget EBITDA]
+
+// Ledger
+EBITDA gap % = DIVIDE([EBITDA gap], [Budget EBITDA])
+
+// Ledger
+Margin = DIVIDE([EBITDA], [Revenue])
+
+// Ledger
+Budget margin = DIVIDE([Budget EBITDA], [Revenue budget])
+
+// Ledger
+Margin gap in pts = ([Margin] - [Budget margin]) * 100
+
+// Ledger
+Sales gap = [Revenue] - [Revenue budget]
+
+// Ledger
+Overrun = [Expenses] - [Expense budget]
+
+// Ledger
+Cost gap % = DIVIDE([Overrun], [Expense budget])
+
+// Ledger
+Impact on EBITDA = SUM(Ledger[Impact])
+
+// Ledger
+Recorded amount = SUM(Ledger[Actual])
+
+// Ledger
+Planned amount = SUM(Ledger[Budget])
+
+// Ledger
+Impact % = DIVIDE([Impact on EBITDA], [Planned amount])
+
+// Ledger
+Bridge residual = [EBITDA gap] - [Impact on EBITDA]
+
+// Ledger
+Rows loaded = COUNTROWS(Ledger)
+
+// Outlook
+FY27 sales = VAR Choice = SELECTEDVALUE(Outlook[Scenario], "Base") RETURN CALCULATE(SUM(Outlook[Amount]), Outlook[Scenario] = Choice, Outlook[Type] = "Revenue")
+
+// Outlook
+FY27 cost = VAR Choice = SELECTEDVALUE(Outlook[Scenario], "Base") RETURN CALCULATE(SUM(Outlook[Amount]), Outlook[Scenario] = Choice, Outlook[Type] = "Expense")
+
+// Outlook
+FY27 EBITDA = [FY27 sales] - [FY27 cost]
+
+// Outlook
+FY27 margin = DIVIDE([FY27 EBITDA], [FY27 sales])
+
+// Outlook
+FY27 case = SELECTEDVALUE(Outlook[Scenario], "Base")
+
+// Outlook
+FY27 growth = VAR Choice = [FY27 case] RETURN IF(HASONEVALUE(Accounts[Account]), CALCULATE(MAX(Outlook[Growth]), Outlook[Scenario] = Choice))

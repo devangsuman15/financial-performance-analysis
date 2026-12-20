@@ -1,0 +1,19 @@
+{
+  "name": "Finance",
+  "dataColors": [
+    "#096D72",
+    "#CA773B",
+    "#385676",
+    "#8A4E62",
+    "#668F9A",
+    "#EAA04A",
+    "#334251",
+    "#547962"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#152F42",
+  "tableAccent": "#096D72",
+  "good": "#147760",
+  "neutral": "#B3762B",
+  "bad": "#AA463A"
+}

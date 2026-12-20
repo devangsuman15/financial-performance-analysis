@@ -1,2 +1,13 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+*.csv text eol=lf
+*.pq text eol=lf
+*.json text eol=lf
+*.bim text eol=lf
+*.pbip text eol=lf
+*.pbir text eol=lf
+*.pbism text eol=lf
+*.dax text eol=lf
+*.xlsx binary
+*.pbit binary
+*.png binary
+*.pdf binary
+

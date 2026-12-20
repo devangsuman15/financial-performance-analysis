@@ -1,0 +1,12 @@
+**/.pbi/
+**/cache.abf
+**/localSettings.json
+**/unappliedChanges.json
+**/__pycache__/
+*.pyc
+~$*
+*.pbix
+Finance_With_Model.xlsx
+.DS_Store
+Thumbs.db
+

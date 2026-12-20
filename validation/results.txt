@@ -1,0 +1,32 @@
+28 verification groups passed.
+PASS   864 unique fiscal month, department and account tuples
+PASS   Calendar and amount checks across all historical records
+PASS   All 18 scenario and account rates are present
+PASS   Baseline FY2026 EBITDA and gap
+PASS   Three independent forecast totals
+PASS   Workbook ZIP integrity and XML parsing
+PASS   Nine worksheets and no Excel error caches
+PASS   All formula cells have cached results
+PASS   Ledger in Excel agrees with all nine source fields and signed impacts
+PASS   All 18 workbook driver cells match the CSV
+PASS   36 monthly results match across seven measures
+PASS   Three annual results match across seven measures
+PASS   Four FY2026 departments match across seven measures
+PASS   Monthly and full-year Base forecasts agree with Excel
+PASS   Dashboard EBITDA, variance, annual margin and outlook
+PASS   Twelve workbook controls return OK
+PASS   Three selection lists and two native charts
+PASS   Two PivotTables and 864 cached source rows
+PASS   PivotTable displayed values for Department
+PASS   PivotTable displayed values for Account
+PASS   Five tables and 26 measures
+PASS   Five relationship endpoints resolve
+PASS   ledger.csv matches the embedded Power Query source
+PASS   drivers.csv matches the embedded Power Query source
+PASS   Five standalone Power Query files match the model
+PASS   Three PBIR pages, 30 non-overlapping objects and valid visual field references
+PASS   Template integrity and matching semantic model
+PASS   Template layout JSON and 30 objects
+
+Scope: original CSVs, saved Excel values and structure, Power BI source references and template packaging.
+Not executed: Excel desktop refresh, Windows automation, Power Query, DAX and rendering in Power BI Desktop.

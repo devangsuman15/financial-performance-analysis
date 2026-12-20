@@ -1,0 +1,865 @@
+Date,FY,Period,Month,Department,Account,Type,Budget,Actual
+2023-04-01,FY2024,1,Apr,Transformers,Net sales,Revenue,13202000,13633188
+2023-04-01,FY2024,1,Apr,Transformers,Materials,Expense,7459130,7873146
+2023-04-01,FY2024,1,Apr,Transformers,Payroll,Expense,1937526,1919707
+2023-04-01,FY2024,1,Apr,Transformers,Freight,Expense,566656,586682
+2023-04-01,FY2024,1,Apr,Transformers,Energy,Expense,639734,667046
+2023-04-01,FY2024,1,Apr,Transformers,Overheads,Expense,1039867,1026261
+2023-04-01,FY2024,1,Apr,Switchgear,Net sales,Revenue,9676000,9408742
+2023-04-01,FY2024,1,Apr,Switchgear,Materials,Expense,5031520,5005592
+2023-04-01,FY2024,1,Apr,Switchgear,Payroll,Expense,1777948,1790688
+2023-04-01,FY2024,1,Apr,Switchgear,Freight,Expense,385648,371631
+2023-04-01,FY2024,1,Apr,Switchgear,Energy,Expense,385518,382055
+2023-04-01,FY2024,1,Apr,Switchgear,Overheads,Expense,887266,884635
+2023-04-01,FY2024,1,Apr,Panels,Net sales,Revenue,6396000,6570458
+2023-04-01,FY2024,1,Apr,Panels,Materials,Expense,3485820,3527251
+2023-04-01,FY2024,1,Apr,Panels,Payroll,Expense,1205780,1204392
+2023-04-01,FY2024,1,Apr,Panels,Freight,Expense,307211,315765
+2023-04-01,FY2024,1,Apr,Panels,Energy,Expense,282383,284857
+2023-04-01,FY2024,1,Apr,Panels,Overheads,Expense,496267,488038
+2023-04-01,FY2024,1,Apr,Services,Net sales,Revenue,4346000,4542262
+2023-04-01,FY2024,1,Apr,Services,Materials,Expense,912660,955328
+2023-04-01,FY2024,1,Apr,Services,Payroll,Expense,2100136,2120624
+2023-04-01,FY2024,1,Apr,Services,Freight,Expense,390843,412419
+2023-04-01,FY2024,1,Apr,Services,Energy,Expense,56159,57871
+2023-04-01,FY2024,1,Apr,Services,Overheads,Expense,526248,531982
+2023-05-01,FY2024,2,May,Transformers,Net sales,Revenue,14168000,14712473
+2023-05-01,FY2024,2,May,Transformers,Materials,Expense,8004920,8260288
+2023-05-01,FY2024,2,May,Transformers,Payroll,Expense,1951784,1983619
+2023-05-01,FY2024,2,May,Transformers,Freight,Expense,603170,626365
+2023-05-01,FY2024,2,May,Transformers,Energy,Expense,667989,675190
+2023-05-01,FY2024,2,May,Transformers,Overheads,Expense,1052811,1039954
+2023-05-01,FY2024,2,May,Switchgear,Net sales,Revenue,10384000,10356179
+2023-05-01,FY2024,2,May,Switchgear,Materials,Expense,5399680,5317388
+2023-05-01,FY2024,2,May,Switchgear,Payroll,Expense,1791032,1816742
+2023-05-01,FY2024,2,May,Switchgear,Freight,Expense,410498,414485
+2023-05-01,FY2024,2,May,Switchgear,Energy,Expense,402545,397457
+2023-05-01,FY2024,2,May,Switchgear,Overheads,Expense,898310,878880
+2023-05-01,FY2024,2,May,Panels,Net sales,Revenue,6864000,6851097
+2023-05-01,FY2024,2,May,Panels,Materials,Expense,3740880,3725717
+2023-05-01,FY2024,2,May,Panels,Payroll,Expense,1214653,1244524
+2023-05-01,FY2024,2,May,Panels,Freight,Expense,327007,331687
+2023-05-01,FY2024,2,May,Panels,Energy,Expense,294856,301839
+2023-05-01,FY2024,2,May,Panels,Overheads,Expense,502445,505260
+2023-05-01,FY2024,2,May,Services,Net sales,Revenue,4664000,4715052
+2023-05-01,FY2024,2,May,Services,Materials,Expense,979440,999658
+2023-05-01,FY2024,2,May,Services,Payroll,Expense,2115590,2154066
+2023-05-01,FY2024,2,May,Services,Freight,Expense,416029,428006
+2023-05-01,FY2024,2,May,Services,Energy,Expense,58639,58834
+2023-05-01,FY2024,2,May,Services,Overheads,Expense,532798,534671
+2023-06-01,FY2024,3,Jun,Transformers,Net sales,Revenue,15617000,16239073
+2023-06-01,FY2024,3,Jun,Transformers,Materials,Expense,8823605,9150232
+2023-06-01,FY2024,3,Jun,Transformers,Payroll,Expense,1973171,1981218
+2023-06-01,FY2024,3,Jun,Transformers,Freight,Expense,657943,685083
+2023-06-01,FY2024,3,Jun,Transformers,Energy,Expense,710372,738127
+2023-06-01,FY2024,3,Jun,Transformers,Overheads,Expense,1072228,1079694
+2023-06-01,FY2024,3,Jun,Switchgear,Net sales,Revenue,11446000,11300681
+2023-06-01,FY2024,3,Jun,Switchgear,Materials,Expense,5951920,5914206
+2023-06-01,FY2024,3,Jun,Switchgear,Payroll,Expense,1810658,1817222
+2023-06-01,FY2024,3,Jun,Switchgear,Freight,Expense,447775,450563
+2023-06-01,FY2024,3,Jun,Switchgear,Energy,Expense,428086,422370
+2023-06-01,FY2024,3,Jun,Switchgear,Overheads,Expense,914878,892323
+2023-06-01,FY2024,3,Jun,Panels,Net sales,Revenue,7566000,7625715
+2023-06-01,FY2024,3,Jun,Panels,Materials,Expense,4123470,4158450
+2023-06-01,FY2024,3,Jun,Panels,Payroll,Expense,1227963,1261367
+2023-06-01,FY2024,3,Jun,Panels,Freight,Expense,356702,354907
+2023-06-01,FY2024,3,Jun,Panels,Energy,Expense,313564,319839
+2023-06-01,FY2024,3,Jun,Panels,Overheads,Expense,511711,518362
+2023-06-01,FY2024,3,Jun,Services,Net sales,Revenue,5141000,5471213
+2023-06-01,FY2024,3,Jun,Services,Materials,Expense,1079610,1128566
+2023-06-01,FY2024,3,Jun,Services,Payroll,Expense,2138773,2126015
+2023-06-01,FY2024,3,Jun,Services,Freight,Expense,453807,476943
+2023-06-01,FY2024,3,Jun,Services,Energy,Expense,62360,64245
+2023-06-01,FY2024,3,Jun,Services,Overheads,Expense,542625,541186
+2023-07-01,FY2024,4,Jul,Transformers,Net sales,Revenue,14651000,15066745
+2023-07-01,FY2024,4,Jul,Transformers,Materials,Expense,8277815,8369311
+2023-07-01,FY2024,4,Jul,Transformers,Payroll,Expense,1958913,1977861
+2023-07-01,FY2024,4,Jul,Transformers,Freight,Expense,621428,626248
+2023-07-01,FY2024,4,Jul,Transformers,Energy,Expense,682117,691743
+2023-07-01,FY2024,4,Jul,Transformers,Overheads,Expense,1059283,1068573
+2023-07-01,FY2024,4,Jul,Switchgear,Net sales,Revenue,10738000,10236965
+2023-07-01,FY2024,4,Jul,Switchgear,Materials,Expense,5583760,5357403
+2023-07-01,FY2024,4,Jul,Switchgear,Payroll,Expense,1797574,1788513
+2023-07-01,FY2024,4,Jul,Switchgear,Freight,Expense,422924,402902
+2023-07-01,FY2024,4,Jul,Switchgear,Energy,Expense,411059,394823
+2023-07-01,FY2024,4,Jul,Switchgear,Overheads,Expense,903833,902897
+2023-07-01,FY2024,4,Jul,Panels,Net sales,Revenue,7098000,7265058
+2023-07-01,FY2024,4,Jul,Panels,Materials,Expense,3868410,3903138
+2023-07-01,FY2024,4,Jul,Panels,Payroll,Expense,1219090,1256751
+2023-07-01,FY2024,4,Jul,Panels,Freight,Expense,336905,350876
+2023-07-01,FY2024,4,Jul,Panels,Energy,Expense,301092,302006
+2023-07-01,FY2024,4,Jul,Panels,Overheads,Expense,505534,503964
+2023-07-01,FY2024,4,Jul,Services,Net sales,Revenue,4823000,5135812
+2023-07-01,FY2024,4,Jul,Services,Materials,Expense,1012830,1084917
+2023-07-01,FY2024,4,Jul,Services,Payroll,Expense,2123318,2167695
+2023-07-01,FY2024,4,Jul,Services,Freight,Expense,428622,455718
+2023-07-01,FY2024,4,Jul,Services,Energy,Expense,59879,62312
+2023-07-01,FY2024,4,Jul,Services,Overheads,Expense,536074,533076
+2023-08-01,FY2024,5,Aug,Transformers,Net sales,Revenue,15456000,15315244
+2023-08-01,FY2024,5,Aug,Transformers,Materials,Expense,8732640,8827253
+2023-08-01,FY2024,5,Aug,Transformers,Payroll,Expense,1970795,1962549
+2023-08-01,FY2024,5,Aug,Transformers,Freight,Expense,651857,657996
+2023-08-01,FY2024,5,Aug,Transformers,Energy,Expense,705663,693648
+2023-08-01,FY2024,5,Aug,Transformers,Overheads,Expense,1070070,1083460
+2023-08-01,FY2024,5,Aug,Switchgear,Net sales,Revenue,11328000,11368929
+2023-08-01,FY2024,5,Aug,Switchgear,Materials,Expense,5890560,5832734
+2023-08-01,FY2024,5,Aug,Switchgear,Payroll,Expense,1808477,1837274
+2023-08-01,FY2024,5,Aug,Switchgear,Freight,Expense,443633,456173
+2023-08-01,FY2024,5,Aug,Switchgear,Energy,Expense,425248,428541
+2023-08-01,FY2024,5,Aug,Switchgear,Overheads,Expense,913037,902989
+2023-08-01,FY2024,5,Aug,Panels,Net sales,Revenue,7488000,7697571
+2023-08-01,FY2024,5,Aug,Panels,Materials,Expense,4080960,4207427
+2023-08-01,FY2024,5,Aug,Panels,Payroll,Expense,1226484,1238421
+2023-08-01,FY2024,5,Aug,Panels,Freight,Expense,353402,356149
+2023-08-01,FY2024,5,Aug,Panels,Energy,Expense,311485,313475
+2023-08-01,FY2024,5,Aug,Panels,Overheads,Expense,510682,501271
+2023-08-01,FY2024,5,Aug,Services,Net sales,Revenue,5088000,5096195
+2023-08-01,FY2024,5,Aug,Services,Materials,Expense,1068480,1053735
+2023-08-01,FY2024,5,Aug,Services,Payroll,Expense,2136197,2179648
+2023-08-01,FY2024,5,Aug,Services,Freight,Expense,449610,459031
+2023-08-01,FY2024,5,Aug,Services,Energy,Expense,61946,62459
+2023-08-01,FY2024,5,Aug,Services,Overheads,Expense,541533,530245
+2023-09-01,FY2024,6,Sep,Transformers,Net sales,Revenue,17227000,17561266
+2023-09-01,FY2024,6,Sep,Transformers,Materials,Expense,9733255,9798838
+2023-09-01,FY2024,6,Sep,Transformers,Payroll,Expense,1996935,1992579
+2023-09-01,FY2024,6,Sep,Transformers,Freight,Expense,718801,737401
+2023-09-01,FY2024,6,Sep,Transformers,Energy,Expense,757465,775619
+2023-09-01,FY2024,6,Sep,Transformers,Overheads,Expense,1093802,1078155
+2023-09-01,FY2024,6,Sep,Switchgear,Net sales,Revenue,12626000,12060412
+2023-09-01,FY2024,6,Sep,Switchgear,Materials,Expense,6565520,6369821
+2023-09-01,FY2024,6,Sep,Switchgear,Payroll,Expense,1832464,1854431
+2023-09-01,FY2024,6,Sep,Switchgear,Freight,Expense,489193,463410
+2023-09-01,FY2024,6,Sep,Switchgear,Energy,Expense,456465,435115
+2023-09-01,FY2024,6,Sep,Switchgear,Overheads,Expense,933286,925802
+2023-09-01,FY2024,6,Sep,Panels,Net sales,Revenue,8346000,8258999
+2023-09-01,FY2024,6,Sep,Panels,Materials,Expense,4548570,4501139
+2023-09-01,FY2024,6,Sep,Panels,Payroll,Expense,1242752,1277292
+2023-09-01,FY2024,6,Sep,Panels,Freight,Expense,389696,385967
+2023-09-01,FY2024,6,Sep,Panels,Energy,Expense,334351,336251
+2023-09-01,FY2024,6,Sep,Panels,Overheads,Expense,522007,507624
+2023-09-01,FY2024,6,Sep,Services,Net sales,Revenue,5671000,5833550
+2023-09-01,FY2024,6,Sep,Services,Materials,Expense,1190910,1231970
+2023-09-01,FY2024,6,Sep,Services,Payroll,Expense,2164531,2192602
+2023-09-01,FY2024,6,Sep,Services,Freight,Expense,495783,519499
+2023-09-01,FY2024,6,Sep,Services,Energy,Expense,66494,67995
+2023-09-01,FY2024,6,Sep,Services,Overheads,Expense,553543,544355
+2023-10-01,FY2024,7,Oct,Transformers,Net sales,Revenue,16583000,17152407
+2023-10-01,FY2024,7,Oct,Transformers,Materials,Expense,9369395,9907544
+2023-10-01,FY2024,7,Oct,Transformers,Payroll,Expense,1987429,2008094
+2023-10-01,FY2024,7,Oct,Transformers,Freight,Expense,694457,731613
+2023-10-01,FY2024,7,Oct,Transformers,Energy,Expense,738628,758205
+2023-10-01,FY2024,7,Oct,Transformers,Overheads,Expense,1085172,1084211
+2023-10-01,FY2024,7,Oct,Switchgear,Net sales,Revenue,12154000,11699311
+2023-10-01,FY2024,7,Oct,Switchgear,Materials,Expense,6320080,5986087
+2023-10-01,FY2024,7,Oct,Switchgear,Payroll,Expense,1823742,1824086
+2023-10-01,FY2024,7,Oct,Switchgear,Freight,Expense,472625,458972
+2023-10-01,FY2024,7,Oct,Switchgear,Energy,Expense,445114,436649
+2023-10-01,FY2024,7,Oct,Switchgear,Overheads,Expense,925922,921336
+2023-10-01,FY2024,7,Oct,Panels,Net sales,Revenue,8034000,8041251
+2023-10-01,FY2024,7,Oct,Panels,Materials,Expense,4378530,4334199
+2023-10-01,FY2024,7,Oct,Panels,Payroll,Expense,1236837,1273308
+2023-10-01,FY2024,7,Oct,Panels,Freight,Expense,376498,374319
+2023-10-01,FY2024,7,Oct,Panels,Energy,Expense,326036,332211
+2023-10-01,FY2024,7,Oct,Panels,Overheads,Expense,517889,510878
+2023-10-01,FY2024,7,Oct,Services,Net sales,Revenue,5459000,5620873
+2023-10-01,FY2024,7,Oct,Services,Materials,Expense,1146390,1174614
+2023-10-01,FY2024,7,Oct,Services,Payroll,Expense,2154227,2167929
+2023-10-01,FY2024,7,Oct,Services,Freight,Expense,478993,493129
+2023-10-01,FY2024,7,Oct,Services,Energy,Expense,64840,65767
+2023-10-01,FY2024,7,Oct,Services,Overheads,Expense,549175,559914
+2023-11-01,FY2024,8,Nov,Transformers,Net sales,Revenue,14329000,14603557
+2023-11-01,FY2024,8,Nov,Transformers,Materials,Expense,8095885,8147554
+2023-11-01,FY2024,8,Nov,Transformers,Payroll,Expense,1954160,1991091
+2023-11-01,FY2024,8,Nov,Transformers,Freight,Expense,609256,615086
+2023-11-01,FY2024,8,Nov,Transformers,Energy,Expense,672698,671734
+2023-11-01,FY2024,8,Nov,Transformers,Overheads,Expense,1054969,1043646
+2023-11-01,FY2024,8,Nov,Switchgear,Net sales,Revenue,10502000,10088204
+2023-11-01,FY2024,8,Nov,Switchgear,Materials,Expense,5461040,5230959
+2023-11-01,FY2024,8,Nov,Switchgear,Payroll,Expense,1793213,1768349
+2023-11-01,FY2024,8,Nov,Switchgear,Freight,Expense,414640,404509
+2023-11-01,FY2024,8,Nov,Switchgear,Energy,Expense,405383,388308
+2023-11-01,FY2024,8,Nov,Switchgear,Overheads,Expense,900151,906205
+2023-11-01,FY2024,8,Nov,Panels,Net sales,Revenue,6942000,7060360
+2023-11-01,FY2024,8,Nov,Panels,Materials,Expense,3783390,3794914
+2023-11-01,FY2024,8,Nov,Panels,Payroll,Expense,1216132,1224117
+2023-11-01,FY2024,8,Nov,Panels,Freight,Expense,330307,332825
+2023-11-01,FY2024,8,Nov,Panels,Energy,Expense,296934,307004
+2023-11-01,FY2024,8,Nov,Panels,Overheads,Expense,503474,496539
+2023-11-01,FY2024,8,Nov,Services,Net sales,Revenue,4717000,4898173
+2023-11-01,FY2024,8,Nov,Services,Materials,Expense,990570,1040972
+2023-11-01,FY2024,8,Nov,Services,Payroll,Expense,2118166,2159849
+2023-11-01,FY2024,8,Nov,Services,Freight,Expense,420226,443518
+2023-11-01,FY2024,8,Nov,Services,Energy,Expense,59053,60559
+2023-11-01,FY2024,8,Nov,Services,Overheads,Expense,533890,535228
+2023-12-01,FY2024,9,Dec,Transformers,Net sales,Revenue,17388000,17096833
+2023-12-01,FY2024,9,Dec,Transformers,Materials,Expense,9824220,9562223
+2023-12-01,FY2024,9,Dec,Transformers,Payroll,Expense,1999311,2012674
+2023-12-01,FY2024,9,Dec,Transformers,Freight,Expense,724886,707087
+2023-12-01,FY2024,9,Dec,Transformers,Energy,Expense,762174,765270
+2023-12-01,FY2024,9,Dec,Transformers,Overheads,Expense,1095959,1061402
+2023-12-01,FY2024,9,Dec,Switchgear,Net sales,Revenue,12744000,12380310
+2023-12-01,FY2024,9,Dec,Switchgear,Materials,Expense,6626880,6337555
+2023-12-01,FY2024,9,Dec,Switchgear,Payroll,Expense,1834645,1869069
+2023-12-01,FY2024,9,Dec,Switchgear,Freight,Expense,493334,486267
+2023-12-01,FY2024,9,Dec,Switchgear,Energy,Expense,459303,442587
+2023-12-01,FY2024,9,Dec,Switchgear,Overheads,Expense,935126,916990
+2023-12-01,FY2024,9,Dec,Panels,Net sales,Revenue,8424000,8342344
+2023-12-01,FY2024,9,Dec,Panels,Materials,Expense,4591080,4480559
+2023-12-01,FY2024,9,Dec,Panels,Payroll,Expense,1244231,1244397
+2023-12-01,FY2024,9,Dec,Panels,Freight,Expense,392995,398479
+2023-12-01,FY2024,9,Dec,Panels,Energy,Expense,336430,334764
+2023-12-01,FY2024,9,Dec,Panels,Overheads,Expense,523037,522034
+2023-12-01,FY2024,9,Dec,Services,Net sales,Revenue,5724000,5813557
+2023-12-01,FY2024,9,Dec,Services,Materials,Expense,1202040,1215917
+2023-12-01,FY2024,9,Dec,Services,Payroll,Expense,2167106,2200467
+2023-12-01,FY2024,9,Dec,Services,Freight,Expense,499981,513531
+2023-12-01,FY2024,9,Dec,Services,Energy,Expense,66907,68680
+2023-12-01,FY2024,9,Dec,Services,Overheads,Expense,554634,549526
+2024-01-01,FY2024,10,Jan,Transformers,Net sales,Revenue,15939000,16108831
+2024-01-01,FY2024,10,Jan,Transformers,Materials,Expense,9005535,9239687
+2024-01-01,FY2024,10,Jan,Transformers,Payroll,Expense,1977924,2026154
+2024-01-01,FY2024,10,Jan,Transformers,Freight,Expense,670114,686744
+2024-01-01,FY2024,10,Jan,Transformers,Energy,Expense,719791,741802
+2024-01-01,FY2024,10,Jan,Transformers,Overheads,Expense,1076543,1052641
+2024-01-01,FY2024,10,Jan,Switchgear,Net sales,Revenue,11682000,11683890
+2024-01-01,FY2024,10,Jan,Switchgear,Materials,Expense,6074640,6093801
+2024-01-01,FY2024,10,Jan,Switchgear,Payroll,Expense,1815019,1836936
+2024-01-01,FY2024,10,Jan,Switchgear,Freight,Expense,456058,460032
+2024-01-01,FY2024,10,Jan,Switchgear,Energy,Expense,433762,435500
+2024-01-01,FY2024,10,Jan,Switchgear,Overheads,Expense,918559,906884
+2024-01-01,FY2024,10,Jan,Panels,Net sales,Revenue,7722000,8049135
+2024-01-01,FY2024,10,Jan,Panels,Materials,Expense,4208490,4469929
+2024-01-01,FY2024,10,Jan,Panels,Payroll,Expense,1230921,1249207
+2024-01-01,FY2024,10,Jan,Panels,Freight,Expense,363301,380819
+2024-01-01,FY2024,10,Jan,Panels,Energy,Expense,317721,329376
+2024-01-01,FY2024,10,Jan,Panels,Overheads,Expense,513770,506294
+2024-01-01,FY2024,10,Jan,Services,Net sales,Revenue,5247000,5502349
+2024-01-01,FY2024,10,Jan,Services,Materials,Expense,1101870,1172777
+2024-01-01,FY2024,10,Jan,Services,Payroll,Expense,2143924,2181373
+2024-01-01,FY2024,10,Jan,Services,Freight,Expense,462202,492088
+2024-01-01,FY2024,10,Jan,Services,Energy,Expense,63187,64628
+2024-01-01,FY2024,10,Jan,Services,Overheads,Expense,544808,536230
+2024-02-01,FY2024,11,Feb,Transformers,Net sales,Revenue,17066000,16873926
+2024-02-01,FY2024,11,Feb,Transformers,Materials,Expense,9642290,9428937
+2024-02-01,FY2024,11,Feb,Transformers,Payroll,Expense,1994558,2015194
+2024-02-01,FY2024,11,Feb,Transformers,Freight,Expense,712715,721940
+2024-02-01,FY2024,11,Feb,Transformers,Energy,Expense,752756,763683
+2024-02-01,FY2024,11,Feb,Transformers,Overheads,Expense,1091644,1094654
+2024-02-01,FY2024,11,Feb,Switchgear,Net sales,Revenue,12508000,12307176
+2024-02-01,FY2024,11,Feb,Switchgear,Materials,Expense,6504160,6514701
+2024-02-01,FY2024,11,Feb,Switchgear,Payroll,Expense,1830284,1881178
+2024-02-01,FY2024,11,Feb,Switchgear,Freight,Expense,485051,471085
+2024-02-01,FY2024,11,Feb,Switchgear,Energy,Expense,453627,446680
+2024-02-01,FY2024,11,Feb,Switchgear,Overheads,Expense,931445,922776
+2024-02-01,FY2024,11,Feb,Panels,Net sales,Revenue,8268000,8215610
+2024-02-01,FY2024,11,Feb,Panels,Materials,Expense,4506060,4522871
+2024-02-01,FY2024,11,Feb,Panels,Payroll,Expense,1241273,1249868
+2024-02-01,FY2024,11,Feb,Panels,Freight,Expense,386396,378198
+2024-02-01,FY2024,11,Feb,Panels,Energy,Expense,332272,331279
+2024-02-01,FY2024,11,Feb,Panels,Overheads,Expense,520978,506845
+2024-02-01,FY2024,11,Feb,Services,Net sales,Revenue,5618000,5888895
+2024-02-01,FY2024,11,Feb,Services,Materials,Expense,1179780,1259779
+2024-02-01,FY2024,11,Feb,Services,Payroll,Expense,2161955,2216238
+2024-02-01,FY2024,11,Feb,Services,Freight,Expense,491586,524885
+2024-02-01,FY2024,11,Feb,Services,Energy,Expense,66080,68851
+2024-02-01,FY2024,11,Feb,Services,Overheads,Expense,552451,542937
+2024-03-01,FY2024,12,Mar,Transformers,Net sales,Revenue,21574000,21188526
+2024-03-01,FY2024,12,Mar,Transformers,Materials,Expense,12189310,12247817
+2024-03-01,FY2024,12,Mar,Transformers,Payroll,Expense,2061096,2107420
+2024-03-01,FY2024,12,Mar,Transformers,Freight,Expense,883117,861079
+2024-03-01,FY2024,12,Mar,Transformers,Energy,Expense,884615,863720
+2024-03-01,FY2024,12,Mar,Transformers,Overheads,Expense,1152052,1121369
+2024-03-01,FY2024,12,Mar,Switchgear,Net sales,Revenue,15812000,16027492
+2024-03-01,FY2024,12,Mar,Switchgear,Materials,Expense,8222240,8308182
+2024-03-01,FY2024,12,Mar,Switchgear,Payroll,Expense,1891342,1950658
+2024-03-01,FY2024,12,Mar,Switchgear,Freight,Expense,601021,607030
+2024-03-01,FY2024,12,Mar,Switchgear,Energy,Expense,533089,535507
+2024-03-01,FY2024,12,Mar,Switchgear,Overheads,Expense,982987,962938
+2024-03-01,FY2024,12,Mar,Panels,Net sales,Revenue,10452000,10544627
+2024-03-01,FY2024,12,Mar,Panels,Materials,Expense,5696340,5864371
+2024-03-01,FY2024,12,Mar,Panels,Payroll,Expense,1282682,1300517
+2024-03-01,FY2024,12,Mar,Panels,Freight,Expense,478780,489734
+2024-03-01,FY2024,12,Mar,Panels,Energy,Expense,390476,389434
+2024-03-01,FY2024,12,Mar,Panels,Overheads,Expense,549806,544522
+2024-03-01,FY2024,12,Mar,Services,Net sales,Revenue,7102000,7461241
+2024-03-01,FY2024,12,Mar,Services,Materials,Expense,1491420,1543819
+2024-03-01,FY2024,12,Mar,Services,Payroll,Expense,2234077,2306199
+2024-03-01,FY2024,12,Mar,Services,Freight,Expense,609118,639787
+2024-03-01,FY2024,12,Mar,Services,Energy,Expense,77656,81439
+2024-03-01,FY2024,12,Mar,Services,Overheads,Expense,583021,588386
+2024-04-01,FY2025,1,Apr,Transformers,Net sales,Revenue,14654220,15021860
+2024-04-01,FY2025,1,Apr,Transformers,Materials,Expense,8279634,8422918
+2024-04-01,FY2025,1,Apr,Transformers,Payroll,Expense,2150653,2218615
+2024-04-01,FY2025,1,Apr,Transformers,Freight,Expense,628988,636471
+2024-04-01,FY2025,1,Apr,Transformers,Energy,Expense,710104,713020
+2024-04-01,FY2025,1,Apr,Transformers,Overheads,Expense,1154252,1157310
+2024-04-01,FY2025,1,Apr,Switchgear,Net sales,Revenue,10740360,10633439
+2024-04-01,FY2025,1,Apr,Switchgear,Materials,Expense,5584987,5485378
+2024-04-01,FY2025,1,Apr,Switchgear,Payroll,Expense,1973523,1948088
+2024-04-01,FY2025,1,Apr,Switchgear,Freight,Expense,428069,417964
+2024-04-01,FY2025,1,Apr,Switchgear,Energy,Expense,427925,419317
+2024-04-01,FY2025,1,Apr,Switchgear,Overheads,Expense,984865,965763
+2024-04-01,FY2025,1,Apr,Panels,Net sales,Revenue,7099560,6935843
+2024-04-01,FY2025,1,Apr,Panels,Materials,Expense,3869260,3832612
+2024-04-01,FY2025,1,Apr,Panels,Payroll,Expense,1338416,1368704
+2024-04-01,FY2025,1,Apr,Panels,Freight,Expense,341004,335037
+2024-04-01,FY2025,1,Apr,Panels,Energy,Expense,313446,309394
+2024-04-01,FY2025,1,Apr,Panels,Overheads,Expense,550857,551568
+2024-04-01,FY2025,1,Apr,Services,Net sales,Revenue,4824060,5037078
+2024-04-01,FY2025,1,Apr,Services,Materials,Expense,1013053,1050997
+2024-04-01,FY2025,1,Apr,Services,Payroll,Expense,2331151,2389787
+2024-04-01,FY2025,1,Apr,Services,Freight,Expense,433836,444112
+2024-04-01,FY2025,1,Apr,Services,Energy,Expense,62336,64772
+2024-04-01,FY2025,1,Apr,Services,Overheads,Expense,584135,587922
+2024-05-01,FY2025,2,May,Transformers,Net sales,Revenue,15726480,15830757
+2024-05-01,FY2025,2,May,Transformers,Materials,Expense,8885461,9075647
+2024-05-01,FY2025,2,May,Transformers,Payroll,Expense,2166480,2212272
+2024-05-01,FY2025,2,May,Transformers,Freight,Expense,669519,680982
+2024-05-01,FY2025,2,May,Transformers,Energy,Expense,741468,749726
+2024-05-01,FY2025,2,May,Transformers,Overheads,Expense,1168620,1157946
+2024-05-01,FY2025,2,May,Switchgear,Net sales,Revenue,11526240,11763998
+2024-05-01,FY2025,2,May,Switchgear,Materials,Expense,5993645,6151574
+2024-05-01,FY2025,2,May,Switchgear,Payroll,Expense,1988046,2013784
+2024-05-01,FY2025,2,May,Switchgear,Freight,Expense,455653,457569
+2024-05-01,FY2025,2,May,Switchgear,Energy,Expense,446825,459037
+2024-05-01,FY2025,2,May,Switchgear,Overheads,Expense,997125,1002446
+2024-05-01,FY2025,2,May,Panels,Net sales,Revenue,7619040,7375760
+2024-05-01,FY2025,2,May,Panels,Materials,Expense,4152377,4118191
+2024-05-01,FY2025,2,May,Panels,Payroll,Expense,1348265,1356516
+2024-05-01,FY2025,2,May,Panels,Freight,Expense,362978,350290
+2024-05-01,FY2025,2,May,Panels,Energy,Expense,327290,328307
+2024-05-01,FY2025,2,May,Panels,Overheads,Expense,557714,554138
+2024-05-01,FY2025,2,May,Services,Net sales,Revenue,5177040,5469955
+2024-05-01,FY2025,2,May,Services,Materials,Expense,1087178,1146271
+2024-05-01,FY2025,2,May,Services,Payroll,Expense,2348305,2352146
+2024-05-01,FY2025,2,May,Services,Freight,Expense,461792,494667
+2024-05-01,FY2025,2,May,Services,Energy,Expense,65090,66531
+2024-05-01,FY2025,2,May,Services,Overheads,Expense,591406,600502
+2024-06-01,FY2025,3,Jun,Transformers,Net sales,Revenue,17334870,17623920
+2024-06-01,FY2025,3,Jun,Transformers,Materials,Expense,9794202,10153991
+2024-06-01,FY2025,3,Jun,Transformers,Payroll,Expense,2190220,2214133
+2024-06-01,FY2025,3,Jun,Transformers,Freight,Expense,730316,733468
+2024-06-01,FY2025,3,Jun,Transformers,Energy,Expense,788513,797023
+2024-06-01,FY2025,3,Jun,Transformers,Overheads,Expense,1190173,1195715
+2024-06-01,FY2025,3,Jun,Switchgear,Net sales,Revenue,12705060,12944563
+2024-06-01,FY2025,3,Jun,Switchgear,Materials,Expense,6606631,6614859
+2024-06-01,FY2025,3,Jun,Switchgear,Payroll,Expense,2009830,2007294
+2024-06-01,FY2025,3,Jun,Switchgear,Freight,Expense,497030,514609
+2024-06-01,FY2025,3,Jun,Switchgear,Energy,Expense,475176,472938
+2024-06-01,FY2025,3,Jun,Switchgear,Overheads,Expense,1015514,1006254
+2024-06-01,FY2025,3,Jun,Panels,Net sales,Revenue,8398260,8051167
+2024-06-01,FY2025,3,Jun,Panels,Materials,Expense,4577052,4442713
+2024-06-01,FY2025,3,Jun,Panels,Payroll,Expense,1363039,1339397
+2024-06-01,FY2025,3,Jun,Panels,Freight,Expense,395939,387916
+2024-06-01,FY2025,3,Jun,Panels,Energy,Expense,348056,341030
+2024-06-01,FY2025,3,Jun,Panels,Overheads,Expense,567999,564261
+2024-06-01,FY2025,3,Jun,Services,Net sales,Revenue,5706510,5765130
+2024-06-01,FY2025,3,Jun,Services,Materials,Expense,1198367,1223132
+2024-06-01,FY2025,3,Jun,Services,Payroll,Expense,2374038,2393951
+2024-06-01,FY2025,3,Jun,Services,Freight,Expense,503726,517980
+2024-06-01,FY2025,3,Jun,Services,Energy,Expense,69219,71145
+2024-06-01,FY2025,3,Jun,Services,Overheads,Expense,602313,602443
+2024-07-01,FY2025,4,Jul,Transformers,Net sales,Revenue,16262610,16486479
+2024-07-01,FY2025,4,Jul,Transformers,Materials,Expense,9188375,9532306
+2024-07-01,FY2025,4,Jul,Transformers,Payroll,Expense,2174393,2164638
+2024-07-01,FY2025,4,Jul,Transformers,Freight,Expense,689785,690787
+2024-07-01,FY2025,4,Jul,Transformers,Energy,Expense,757150,762243
+2024-07-01,FY2025,4,Jul,Transformers,Overheads,Expense,1175805,1161250
+2024-07-01,FY2025,4,Jul,Switchgear,Net sales,Revenue,11919180,12307090
+2024-07-01,FY2025,4,Jul,Switchgear,Materials,Expense,6197974,6405503
+2024-07-01,FY2025,4,Jul,Switchgear,Payroll,Expense,1995307,2003996
+2024-07-01,FY2025,4,Jul,Switchgear,Freight,Expense,469445,490373
+2024-07-01,FY2025,4,Jul,Switchgear,Energy,Expense,456275,472583
+2024-07-01,FY2025,4,Jul,Switchgear,Overheads,Expense,1003254,1020508
+2024-07-01,FY2025,4,Jul,Panels,Net sales,Revenue,7878780,7948770
+2024-07-01,FY2025,4,Jul,Panels,Materials,Expense,4293935,4389368
+2024-07-01,FY2025,4,Jul,Panels,Payroll,Expense,1353190,1352355
+2024-07-01,FY2025,4,Jul,Panels,Freight,Expense,373965,375842
+2024-07-01,FY2025,4,Jul,Panels,Energy,Expense,334212,334321
+2024-07-01,FY2025,4,Jul,Panels,Overheads,Expense,561142,568136
+2024-07-01,FY2025,4,Jul,Services,Net sales,Revenue,5353530,5525334
+2024-07-01,FY2025,4,Jul,Services,Materials,Expense,1124241,1139858
+2024-07-01,FY2025,4,Jul,Services,Payroll,Expense,2356883,2338938
+2024-07-01,FY2025,4,Jul,Services,Freight,Expense,475770,494465
+2024-07-01,FY2025,4,Jul,Services,Energy,Expense,66466,68631
+2024-07-01,FY2025,4,Jul,Services,Overheads,Expense,595042,595434
+2024-08-01,FY2025,5,Aug,Transformers,Net sales,Revenue,17156160,17085070
+2024-08-01,FY2025,5,Aug,Transformers,Materials,Expense,9693230,9515406
+2024-08-01,FY2025,5,Aug,Transformers,Payroll,Expense,2187582,2179980
+2024-08-01,FY2025,5,Aug,Transformers,Freight,Expense,723561,710077
+2024-08-01,FY2025,5,Aug,Transformers,Energy,Expense,783286,783085
+2024-08-01,FY2025,5,Aug,Transformers,Overheads,Expense,1187778,1158955
+2024-08-01,FY2025,5,Aug,Switchgear,Net sales,Revenue,12574080,12683136
+2024-08-01,FY2025,5,Aug,Switchgear,Materials,Expense,6538522,6640884
+2024-08-01,FY2025,5,Aug,Switchgear,Payroll,Expense,2007410,1997609
+2024-08-01,FY2025,5,Aug,Switchgear,Freight,Expense,492432,501638
+2024-08-01,FY2025,5,Aug,Switchgear,Energy,Expense,472026,479676
+2024-08-01,FY2025,5,Aug,Switchgear,Overheads,Expense,1013471,1014254
+2024-08-01,FY2025,5,Aug,Panels,Net sales,Revenue,8311680,8379241
+2024-08-01,FY2025,5,Aug,Panels,Materials,Expense,4529866,4565516
+2024-08-01,FY2025,5,Aug,Panels,Payroll,Expense,1361398,1385850
+2024-08-01,FY2025,5,Aug,Panels,Freight,Expense,392277,395245
+2024-08-01,FY2025,5,Aug,Panels,Energy,Expense,345749,354562
+2024-08-01,FY2025,5,Aug,Panels,Overheads,Expense,566857,563853
+2024-08-01,FY2025,5,Aug,Services,Net sales,Revenue,5647680,5848564
+2024-08-01,FY2025,5,Aug,Services,Materials,Expense,1186013,1208926
+2024-08-01,FY2025,5,Aug,Services,Payroll,Expense,2371178,2388981
+2024-08-01,FY2025,5,Aug,Services,Freight,Expense,499067,510920
+2024-08-01,FY2025,5,Aug,Services,Energy,Expense,68761,70048
+2024-08-01,FY2025,5,Aug,Services,Overheads,Expense,601101,606515
+2024-09-01,FY2025,6,Sep,Transformers,Net sales,Revenue,19121970,20138283
+2024-09-01,FY2025,6,Sep,Transformers,Materials,Expense,10803913,11273506
+2024-09-01,FY2025,6,Sep,Transformers,Payroll,Expense,2216597,2289357
+2024-09-01,FY2025,6,Sep,Transformers,Freight,Expense,797869,832296
+2024-09-01,FY2025,6,Sep,Transformers,Energy,Expense,840786,864443
+2024-09-01,FY2025,6,Sep,Transformers,Overheads,Expense,1214120,1240403
+2024-09-01,FY2025,6,Sep,Switchgear,Net sales,Revenue,14014860,13914740
+2024-09-01,FY2025,6,Sep,Switchgear,Materials,Expense,7287727,7227923
+2024-09-01,FY2025,6,Sep,Switchgear,Payroll,Expense,2034036,2087541
+2024-09-01,FY2025,6,Sep,Switchgear,Freight,Expense,543004,552592
+2024-09-01,FY2025,6,Sep,Switchgear,Energy,Expense,506676,495083
+2024-09-01,FY2025,6,Sep,Switchgear,Overheads,Expense,1035947,1048271
+2024-09-01,FY2025,6,Sep,Panels,Net sales,Revenue,9264060,8890865
+2024-09-01,FY2025,6,Sep,Panels,Materials,Expense,5048913,4753956
+2024-09-01,FY2025,6,Sep,Panels,Payroll,Expense,1379455,1378818
+2024-09-01,FY2025,6,Sep,Panels,Freight,Expense,432562,427667
+2024-09-01,FY2025,6,Sep,Panels,Energy,Expense,371129,359981
+2024-09-01,FY2025,6,Sep,Panels,Overheads,Expense,579428,561276
+2024-09-01,FY2025,6,Sep,Services,Net sales,Revenue,6294810,6584452
+2024-09-01,FY2025,6,Sep,Services,Materials,Expense,1321910,1362651
+2024-09-01,FY2025,6,Sep,Services,Payroll,Expense,2402629,2462524
+2024-09-01,FY2025,6,Sep,Services,Freight,Expense,550319,571173
+2024-09-01,FY2025,6,Sep,Services,Energy,Expense,73808,77422
+2024-09-01,FY2025,6,Sep,Services,Overheads,Expense,614432,621024
+2024-10-01,FY2025,7,Oct,Transformers,Net sales,Revenue,18407130,18837740
+2024-10-01,FY2025,7,Oct,Transformers,Materials,Expense,10400028,10490291
+2024-10-01,FY2025,7,Oct,Transformers,Payroll,Expense,2206046,2247954
+2024-10-01,FY2025,7,Oct,Transformers,Freight,Expense,770848,774352
+2024-10-01,FY2025,7,Oct,Transformers,Energy,Expense,819877,833388
+2024-10-01,FY2025,7,Oct,Transformers,Overheads,Expense,1204541,1190602
+2024-10-01,FY2025,7,Oct,Switchgear,Net sales,Revenue,13490940,14047364
+2024-10-01,FY2025,7,Oct,Switchgear,Materials,Expense,7015289,7168409
+2024-10-01,FY2025,7,Oct,Switchgear,Payroll,Expense,2024354,2044420
+2024-10-01,FY2025,7,Oct,Switchgear,Freight,Expense,524614,536183
+2024-10-01,FY2025,7,Oct,Switchgear,Energy,Expense,494076,506895
+2024-10-01,FY2025,7,Oct,Switchgear,Overheads,Expense,1027774,1049414
+2024-10-01,FY2025,7,Oct,Panels,Net sales,Revenue,8917740,8646600
+2024-10-01,FY2025,7,Oct,Panels,Materials,Expense,4860168,4676279
+2024-10-01,FY2025,7,Oct,Panels,Payroll,Expense,1372889,1359431
+2024-10-01,FY2025,7,Oct,Panels,Freight,Expense,417913,408999
+2024-10-01,FY2025,7,Oct,Panels,Energy,Expense,361900,355354
+2024-10-01,FY2025,7,Oct,Panels,Overheads,Expense,574857,566239
+2024-10-01,FY2025,7,Oct,Services,Net sales,Revenue,6059490,6494204
+2024-10-01,FY2025,7,Oct,Services,Materials,Expense,1272493,1375010
+2024-10-01,FY2025,7,Oct,Services,Payroll,Expense,2391192,2419040
+2024-10-01,FY2025,7,Oct,Services,Freight,Expense,531682,577789
+2024-10-01,FY2025,7,Oct,Services,Energy,Expense,71973,74082
+2024-10-01,FY2025,7,Oct,Services,Overheads,Expense,609585,607238
+2024-11-01,FY2025,8,Nov,Transformers,Net sales,Revenue,15905190,16349968
+2024-11-01,FY2025,8,Nov,Transformers,Materials,Expense,8986432,9396573
+2024-11-01,FY2025,8,Nov,Transformers,Payroll,Expense,2169118,2150954
+2024-11-01,FY2025,8,Nov,Transformers,Freight,Expense,676274,702446
+2024-11-01,FY2025,8,Nov,Transformers,Energy,Expense,746695,761363
+2024-11-01,FY2025,8,Nov,Transformers,Overheads,Expense,1171015,1158179
+2024-11-01,FY2025,8,Nov,Switchgear,Net sales,Revenue,11657220,11848344
+2024-11-01,FY2025,8,Nov,Switchgear,Materials,Expense,6061754,6073693
+2024-11-01,FY2025,8,Nov,Switchgear,Payroll,Expense,1990466,2034234
+2024-11-01,FY2025,8,Nov,Switchgear,Freight,Expense,460251,474501
+2024-11-01,FY2025,8,Nov,Switchgear,Energy,Expense,449975,462148
+2024-11-01,FY2025,8,Nov,Switchgear,Overheads,Expense,999168,980332
+2024-11-01,FY2025,8,Nov,Panels,Net sales,Revenue,7705620,7612754
+2024-11-01,FY2025,8,Nov,Panels,Materials,Expense,4199563,4129957
+2024-11-01,FY2025,8,Nov,Panels,Payroll,Expense,1349907,1367462
+2024-11-01,FY2025,8,Nov,Panels,Freight,Expense,366640,367845
+2024-11-01,FY2025,8,Nov,Panels,Energy,Expense,329597,327041
+2024-11-01,FY2025,8,Nov,Panels,Overheads,Expense,558857,550475
+2024-11-01,FY2025,8,Nov,Services,Net sales,Revenue,5235870,5362757
+2024-11-01,FY2025,8,Nov,Services,Materials,Expense,1099533,1129860
+2024-11-01,FY2025,8,Nov,Services,Payroll,Expense,2351164,2363465
+2024-11-01,FY2025,8,Nov,Services,Freight,Expense,466451,474529
+2024-11-01,FY2025,8,Nov,Services,Energy,Expense,65548,65972
+2024-11-01,FY2025,8,Nov,Services,Overheads,Expense,592618,582256
+2024-12-01,FY2025,9,Dec,Transformers,Net sales,Revenue,19300680,20351660
+2024-12-01,FY2025,9,Dec,Transformers,Materials,Expense,10904884,11369898
+2024-12-01,FY2025,9,Dec,Transformers,Payroll,Expense,2219235,2290522
+2024-12-01,FY2025,9,Dec,Transformers,Freight,Expense,804624,852968
+2024-12-01,FY2025,9,Dec,Transformers,Energy,Expense,846013,873608
+2024-12-01,FY2025,9,Dec,Transformers,Overheads,Expense,1216515,1218737
+2024-12-01,FY2025,9,Dec,Switchgear,Net sales,Revenue,14145840,14628067
+2024-12-01,FY2025,9,Dec,Switchgear,Materials,Expense,7355837,7504919
+2024-12-01,FY2025,9,Dec,Switchgear,Payroll,Expense,2036456,2027592
+2024-12-01,FY2025,9,Dec,Switchgear,Freight,Expense,547601,578062
+2024-12-01,FY2025,9,Dec,Switchgear,Energy,Expense,509827,529413
+2024-12-01,FY2025,9,Dec,Switchgear,Overheads,Expense,1037990,1019150
+2024-12-01,FY2025,9,Dec,Panels,Net sales,Revenue,9350640,9299199
+2024-12-01,FY2025,9,Dec,Panels,Materials,Expense,5096099,5133310
+2024-12-01,FY2025,9,Dec,Panels,Payroll,Expense,1381096,1388579
+2024-12-01,FY2025,9,Dec,Panels,Freight,Expense,436225,432539
+2024-12-01,FY2025,9,Dec,Panels,Energy,Expense,373437,372220
+2024-12-01,FY2025,9,Dec,Panels,Overheads,Expense,580571,571798
+2024-12-01,FY2025,9,Dec,Services,Net sales,Revenue,6353640,6760805
+2024-12-01,FY2025,9,Dec,Services,Materials,Expense,1334264,1405233
+2024-12-01,FY2025,9,Dec,Services,Payroll,Expense,2405488,2437857
+2024-12-01,FY2025,9,Dec,Services,Freight,Expense,554979,594262
+2024-12-01,FY2025,9,Dec,Services,Energy,Expense,74267,77537
+2024-12-01,FY2025,9,Dec,Services,Overheads,Expense,615644,609493
+2025-01-01,FY2025,10,Jan,Transformers,Net sales,Revenue,17692290,18003757
+2025-01-01,FY2025,10,Jan,Transformers,Materials,Expense,9996144,10394456
+2025-01-01,FY2025,10,Jan,Transformers,Payroll,Expense,2195495,2251412
+2025-01-01,FY2025,10,Jan,Transformers,Freight,Expense,743827,742957
+2025-01-01,FY2025,10,Jan,Transformers,Energy,Expense,798968,821350
+2025-01-01,FY2025,10,Jan,Transformers,Overheads,Expense,1194962,1176101
+2025-01-01,FY2025,10,Jan,Switchgear,Net sales,Revenue,12967020,12963208
+2025-01-01,FY2025,10,Jan,Switchgear,Materials,Expense,6742850,6876392
+2025-01-01,FY2025,10,Jan,Switchgear,Payroll,Expense,2014671,1986887
+2025-01-01,FY2025,10,Jan,Switchgear,Freight,Expense,506225,512063
+2025-01-01,FY2025,10,Jan,Switchgear,Energy,Expense,481476,492695
+2025-01-01,FY2025,10,Jan,Switchgear,Overheads,Expense,1019601,1013635
+2025-01-01,FY2025,10,Jan,Panels,Net sales,Revenue,8571420,8510250
+2025-01-01,FY2025,10,Jan,Panels,Materials,Expense,4671424,4660860
+2025-01-01,FY2025,10,Jan,Panels,Payroll,Expense,1366322,1348994
+2025-01-01,FY2025,10,Jan,Panels,Freight,Expense,403264,399278
+2025-01-01,FY2025,10,Jan,Panels,Energy,Expense,352671,359172
+2025-01-01,FY2025,10,Jan,Panels,Overheads,Expense,570285,568852
+2025-01-01,FY2025,10,Jan,Services,Net sales,Revenue,5824170,6148699
+2025-01-01,FY2025,10,Jan,Services,Materials,Expense,1223076,1276087
+2025-01-01,FY2025,10,Jan,Services,Payroll,Expense,2379756,2465429
+2025-01-01,FY2025,10,Jan,Services,Freight,Expense,513045,549517
+2025-01-01,FY2025,10,Jan,Services,Energy,Expense,70137,72964
+2025-01-01,FY2025,10,Jan,Services,Overheads,Expense,604737,618667
+2025-02-01,FY2025,11,Feb,Transformers,Net sales,Revenue,18943260,18915044
+2025-02-01,FY2025,11,Feb,Transformers,Materials,Expense,10702942,10480411
+2025-02-01,FY2025,11,Feb,Transformers,Payroll,Expense,2213960,2220498
+2025-02-01,FY2025,11,Feb,Transformers,Freight,Expense,791113,810271
+2025-02-01,FY2025,11,Feb,Transformers,Energy,Expense,835559,838929
+2025-02-01,FY2025,11,Feb,Transformers,Overheads,Expense,1211725,1229104
+2025-02-01,FY2025,11,Feb,Switchgear,Net sales,Revenue,13883880,13689340
+2025-02-01,FY2025,11,Feb,Switchgear,Materials,Expense,7219618,7149507
+2025-02-01,FY2025,11,Feb,Switchgear,Payroll,Expense,2031615,2005120
+2025-02-01,FY2025,11,Feb,Switchgear,Freight,Expense,538406,532124
+2025-02-01,FY2025,11,Feb,Switchgear,Energy,Expense,503526,504621
+2025-02-01,FY2025,11,Feb,Switchgear,Overheads,Expense,1033904,1042359
+2025-02-01,FY2025,11,Feb,Panels,Net sales,Revenue,9177480,8811856
+2025-02-01,FY2025,11,Feb,Panels,Materials,Expense,5001727,4910004
+2025-02-01,FY2025,11,Feb,Panels,Payroll,Expense,1377813,1389219
+2025-02-01,FY2025,11,Feb,Panels,Freight,Expense,428900,412375
+2025-02-01,FY2025,11,Feb,Panels,Energy,Expense,368822,363569
+2025-02-01,FY2025,11,Feb,Panels,Overheads,Expense,578285,576061
+2025-02-01,FY2025,11,Feb,Services,Net sales,Revenue,6235980,6492229
+2025-02-01,FY2025,11,Feb,Services,Materials,Expense,1309556,1339721
+2025-02-01,FY2025,11,Feb,Services,Payroll,Expense,2399770,2381029
+2025-02-01,FY2025,11,Feb,Services,Freight,Expense,545660,571384
+2025-02-01,FY2025,11,Feb,Services,Energy,Expense,73349,74587
+2025-02-01,FY2025,11,Feb,Services,Overheads,Expense,613220,605890
+2025-03-01,FY2025,12,Mar,Transformers,Net sales,Revenue,23947140,25430796
+2025-03-01,FY2025,12,Mar,Transformers,Materials,Expense,13530134,14369695
+2025-03-01,FY2025,12,Mar,Transformers,Payroll,Expense,2287817,2320240
+2025-03-01,FY2025,12,Mar,Transformers,Freight,Expense,980260,1043943
+2025-03-01,FY2025,12,Mar,Transformers,Energy,Expense,981922,1028708
+2025-03-01,FY2025,12,Mar,Transformers,Overheads,Expense,1278777,1285514
+2025-03-01,FY2025,12,Mar,Switchgear,Net sales,Revenue,17551320,18008257
+2025-03-01,FY2025,12,Mar,Switchgear,Materials,Expense,9126686,9226464
+2025-03-01,FY2025,12,Mar,Switchgear,Payroll,Expense,2099389,2130777
+2025-03-01,FY2025,12,Mar,Switchgear,Freight,Expense,667134,698200
+2025-03-01,FY2025,12,Mar,Switchgear,Energy,Expense,591728,598717
+2025-03-01,FY2025,12,Mar,Switchgear,Overheads,Expense,1091116,1067433
+2025-03-01,FY2025,12,Mar,Panels,Net sales,Revenue,11601720,11165774
+2025-03-01,FY2025,12,Mar,Panels,Materials,Expense,6322937,6061880
+2025-03-01,FY2025,12,Mar,Panels,Payroll,Expense,1423777,1415663
+2025-03-01,FY2025,12,Mar,Panels,Freight,Expense,531445,519809
+2025-03-01,FY2025,12,Mar,Panels,Energy,Expense,433428,419134
+2025-03-01,FY2025,12,Mar,Panels,Overheads,Expense,610285,605411
+2025-03-01,FY2025,12,Mar,Services,Net sales,Revenue,7883220,8270564
+2025-03-01,FY2025,12,Mar,Services,Materials,Expense,1655476,1759671
+2025-03-01,FY2025,12,Mar,Services,Payroll,Expense,2479826,2542352
+2025-03-01,FY2025,12,Mar,Services,Freight,Expense,676121,708236
+2025-03-01,FY2025,12,Mar,Services,Energy,Expense,86198,90113
+2025-03-01,FY2025,12,Mar,Services,Overheads,Expense,647154,655644
+2025-04-01,FY2026,1,Apr,Transformers,Net sales,Revenue,16436490,16184732
+2025-04-01,FY2026,1,Apr,Transformers,Materials,Expense,9286617,9584583
+2025-04-01,FY2026,1,Apr,Transformers,Payroll,Expense,2412219,2443516
+2025-04-01,FY2026,1,Apr,Transformers,Freight,Expense,705486,685062
+2025-04-01,FY2026,1,Apr,Transformers,Energy,Expense,796468,863156
+2025-04-01,FY2026,1,Apr,Transformers,Overheads,Expense,1294634,1300996
+2025-04-01,FY2026,1,Apr,Switchgear,Net sales,Revenue,12046620,12636608
+2025-04-01,FY2026,1,Apr,Switchgear,Materials,Expense,6264242,6403019
+2025-04-01,FY2026,1,Apr,Switchgear,Payroll,Expense,2213546,2248398
+2025-04-01,FY2026,1,Apr,Switchgear,Freight,Expense,480131,502657
+2025-04-01,FY2026,1,Apr,Switchgear,Energy,Expense,479970,539979
+2025-04-01,FY2026,1,Apr,Switchgear,Overheads,Expense,1104646,1101354
+2025-04-01,FY2026,1,Apr,Panels,Net sales,Revenue,7963020,7583414
+2025-04-01,FY2026,1,Apr,Panels,Materials,Expense,4339846,4103549
+2025-04-01,FY2026,1,Apr,Panels,Payroll,Expense,1501196,1558918
+2025-04-01,FY2026,1,Apr,Panels,Freight,Expense,382477,448751
+2025-04-01,FY2026,1,Apr,Panels,Energy,Expense,351567,348828
+2025-04-01,FY2026,1,Apr,Panels,Overheads,Expense,617853,598479
+2025-04-01,FY2026,1,Apr,Services,Net sales,Revenue,5410770,5777859
+2025-04-01,FY2026,1,Apr,Services,Materials,Expense,1136262,1231222
+2025-04-01,FY2026,1,Apr,Services,Payroll,Expense,2614669,2575927
+2025-04-01,FY2026,1,Apr,Services,Freight,Expense,486600,507682
+2025-04-01,FY2026,1,Apr,Services,Energy,Expense,69918,74195
+2025-04-01,FY2026,1,Apr,Services,Overheads,Expense,655178,658702
+2025-05-01,FY2026,2,May,Transformers,Net sales,Revenue,17639160,16954897
+2025-05-01,FY2026,2,May,Transformers,Materials,Expense,9966125,10257422
+2025-05-01,FY2026,2,May,Transformers,Payroll,Expense,2429971,2449700
+2025-05-01,FY2026,2,May,Transformers,Freight,Expense,750947,736914
+2025-05-01,FY2026,2,May,Transformers,Energy,Expense,831646,907884
+2025-05-01,FY2026,2,May,Transformers,Overheads,Expense,1310750,1297910
+2025-05-01,FY2026,2,May,Switchgear,Net sales,Revenue,12928080,14002689
+2025-05-01,FY2026,2,May,Switchgear,Materials,Expense,6722602,7236793
+2025-05-01,FY2026,2,May,Switchgear,Payroll,Expense,2229835,2310802
+2025-05-01,FY2026,2,May,Switchgear,Freight,Expense,511071,557760
+2025-05-01,FY2026,2,May,Switchgear,Energy,Expense,501169,592965
+2025-05-01,FY2026,2,May,Switchgear,Overheads,Expense,1118396,1106863
+2025-05-01,FY2026,2,May,Panels,Net sales,Revenue,8545680,8098859
+2025-05-01,FY2026,2,May,Panels,Materials,Expense,4657396,4390831
+2025-05-01,FY2026,2,May,Panels,Payroll,Expense,1512244,1610952
+2025-05-01,FY2026,2,May,Panels,Freight,Expense,407124,479763
+2025-05-01,FY2026,2,May,Panels,Energy,Expense,367095,355952
+2025-05-01,FY2026,2,May,Panels,Overheads,Expense,625544,612690
+2025-05-01,FY2026,2,May,Services,Net sales,Revenue,5806680,6343722
+2025-05-01,FY2026,2,May,Services,Materials,Expense,1219403,1327051
+2025-05-01,FY2026,2,May,Services,Payroll,Expense,2633910,2626624
+2025-05-01,FY2026,2,May,Services,Freight,Expense,517956,555906
+2025-05-01,FY2026,2,May,Services,Energy,Expense,73006,79096
+2025-05-01,FY2026,2,May,Services,Overheads,Expense,663334,680408
+2025-06-01,FY2026,3,Jun,Transformers,Net sales,Revenue,19443165,18688194
+2025-06-01,FY2026,3,Jun,Transformers,Materials,Expense,10985388,11068611
+2025-06-01,FY2026,3,Jun,Transformers,Payroll,Expense,2456598,2421884
+2025-06-01,FY2026,3,Jun,Transformers,Freight,Expense,819139,790580
+2025-06-01,FY2026,3,Jun,Transformers,Energy,Expense,884413,943902
+2025-06-01,FY2026,3,Jun,Transformers,Overheads,Expense,1334924,1317765
+2025-06-01,FY2026,3,Jun,Switchgear,Net sales,Revenue,14250270,15186993
+2025-06-01,FY2026,3,Jun,Switchgear,Materials,Expense,7410140,7712229
+2025-06-01,FY2026,3,Jun,Switchgear,Payroll,Expense,2254269,2312592
+2025-06-01,FY2026,3,Jun,Switchgear,Freight,Expense,557479,596392
+2025-06-01,FY2026,3,Jun,Switchgear,Energy,Expense,532967,618136
+2025-06-01,FY2026,3,Jun,Switchgear,Overheads,Expense,1139023,1143924
+2025-06-01,FY2026,3,Jun,Panels,Net sales,Revenue,9419670,9040112
+2025-06-01,FY2026,3,Jun,Panels,Materials,Expense,5133720,4999844
+2025-06-01,FY2026,3,Jun,Panels,Payroll,Expense,1528814,1590389
+2025-06-01,FY2026,3,Jun,Panels,Freight,Expense,444094,536524
+2025-06-01,FY2026,3,Jun,Panels,Energy,Expense,390387,376737
+2025-06-01,FY2026,3,Jun,Panels,Overheads,Expense,637080,635859
+2025-06-01,FY2026,3,Jun,Services,Net sales,Revenue,6400545,6742679
+2025-06-01,FY2026,3,Jun,Services,Materials,Expense,1344114,1436301
+2025-06-01,FY2026,3,Jun,Services,Payroll,Expense,2662772,2675067
+2025-06-01,FY2026,3,Jun,Services,Freight,Expense,564990,602426
+2025-06-01,FY2026,3,Jun,Services,Energy,Expense,77638,81077
+2025-06-01,FY2026,3,Jun,Services,Overheads,Expense,675568,680350
+2025-07-01,FY2026,4,Jul,Transformers,Net sales,Revenue,18240495,17705481
+2025-07-01,FY2026,4,Jul,Transformers,Materials,Expense,10305880,10680395
+2025-07-01,FY2026,4,Jul,Transformers,Payroll,Expense,2438846,2502862
+2025-07-01,FY2026,4,Jul,Transformers,Freight,Expense,773678,772504
+2025-07-01,FY2026,4,Jul,Transformers,Energy,Expense,849235,943035
+2025-07-01,FY2026,4,Jul,Transformers,Overheads,Expense,1318808,1307614
+2025-07-01,FY2026,4,Jul,Switchgear,Net sales,Revenue,13368810,14199465
+2025-07-01,FY2026,4,Jul,Switchgear,Materials,Expense,6951781,7189867
+2025-07-01,FY2026,4,Jul,Switchgear,Payroll,Expense,2237980,2255768
+2025-07-01,FY2026,4,Jul,Switchgear,Freight,Expense,526540,548337
+2025-07-01,FY2026,4,Jul,Switchgear,Energy,Expense,511768,596683
+2025-07-01,FY2026,4,Jul,Switchgear,Overheads,Expense,1125272,1144480
+2025-07-01,FY2026,4,Jul,Panels,Net sales,Revenue,8837010,8087216
+2025-07-01,FY2026,4,Jul,Panels,Materials,Expense,4816170,4428122
+2025-07-01,FY2026,4,Jul,Panels,Payroll,Expense,1517767,1614462
+2025-07-01,FY2026,4,Jul,Panels,Freight,Expense,419447,486752
+2025-07-01,FY2026,4,Jul,Panels,Energy,Expense,374859,361231
+2025-07-01,FY2026,4,Jul,Panels,Overheads,Expense,629389,610471
+2025-07-01,FY2026,4,Jul,Services,Net sales,Revenue,6004635,6505701
+2025-07-01,FY2026,4,Jul,Services,Materials,Expense,1260973,1355253
+2025-07-01,FY2026,4,Jul,Services,Payroll,Expense,2643531,2695617
+2025-07-01,FY2026,4,Jul,Services,Freight,Expense,533634,572641
+2025-07-01,FY2026,4,Jul,Services,Energy,Expense,74550,79506
+2025-07-01,FY2026,4,Jul,Services,Overheads,Expense,667412,676001
+2025-08-01,FY2026,5,Aug,Transformers,Net sales,Revenue,19242720,17489656
+2025-08-01,FY2026,5,Aug,Transformers,Materials,Expense,10872137,11281469
+2025-08-01,FY2026,5,Aug,Transformers,Payroll,Expense,2453639,2470304
+2025-08-01,FY2026,5,Aug,Transformers,Freight,Expense,811562,732552
+2025-08-01,FY2026,5,Aug,Transformers,Energy,Expense,878550,912512
+2025-08-01,FY2026,5,Aug,Transformers,Overheads,Expense,1332238,1327417
+2025-08-01,FY2026,5,Aug,Switchgear,Net sales,Revenue,14103360,15153499
+2025-08-01,FY2026,5,Aug,Switchgear,Materials,Expense,7333747,7619483
+2025-08-01,FY2026,5,Aug,Switchgear,Payroll,Expense,2251554,2333802
+2025-08-01,FY2026,5,Aug,Switchgear,Freight,Expense,552323,587232
+2025-08-01,FY2026,5,Aug,Switchgear,Energy,Expense,529434,614133
+2025-08-01,FY2026,5,Aug,Switchgear,Overheads,Expense,1136731,1164192
+2025-08-01,FY2026,5,Aug,Panels,Net sales,Revenue,9322560,8619056
+2025-08-01,FY2026,5,Aug,Panels,Materials,Expense,5080795,4812793
+2025-08-01,FY2026,5,Aug,Panels,Payroll,Expense,1526973,1595901
+2025-08-01,FY2026,5,Aug,Panels,Freight,Expense,439986,513284
+2025-08-01,FY2026,5,Aug,Panels,Energy,Expense,387799,369620
+2025-08-01,FY2026,5,Aug,Panels,Overheads,Expense,635799,634468
+2025-08-01,FY2026,5,Aug,Services,Net sales,Revenue,6334560,6764982
+2025-08-01,FY2026,5,Aug,Services,Materials,Expense,1330258,1441877
+2025-08-01,FY2026,5,Aug,Services,Payroll,Expense,2659565,2682191
+2025-08-01,FY2026,5,Aug,Services,Freight,Expense,559764,588903
+2025-08-01,FY2026,5,Aug,Services,Energy,Expense,77123,82086
+2025-08-01,FY2026,5,Aug,Services,Overheads,Expense,674208,691872
+2025-09-01,FY2026,6,Sep,Transformers,Net sales,Revenue,21447615,19109476
+2025-09-01,FY2026,6,Sep,Transformers,Materials,Expense,12117902,11892753
+2025-09-01,FY2026,6,Sep,Transformers,Payroll,Expense,2486183,2526160
+2025-09-01,FY2026,6,Sep,Transformers,Freight,Expense,894907,798824
+2025-09-01,FY2026,6,Sep,Transformers,Energy,Expense,943044,981462
+2025-09-01,FY2026,6,Sep,Transformers,Overheads,Expense,1361783,1335299
+2025-09-01,FY2026,6,Sep,Switchgear,Net sales,Revenue,15719370,16832793
+2025-09-01,FY2026,6,Sep,Switchgear,Materials,Expense,8174072,8532196
+2025-09-01,FY2026,6,Sep,Switchgear,Payroll,Expense,2281418,2281908
+2025-09-01,FY2026,6,Sep,Switchgear,Freight,Expense,609045,641263
+2025-09-01,FY2026,6,Sep,Switchgear,Energy,Expense,568299,650853
+2025-09-01,FY2026,6,Sep,Switchgear,Overheads,Expense,1161941,1183872
+2025-09-01,FY2026,6,Sep,Panels,Net sales,Revenue,10390770,9577146
+2025-09-01,FY2026,6,Sep,Panels,Materials,Expense,5662970,5209156
+2025-09-01,FY2026,6,Sep,Panels,Payroll,Expense,1547226,1647955
+2025-09-01,FY2026,6,Sep,Panels,Freight,Expense,485171,567513
+2025-09-01,FY2026,6,Sep,Panels,Energy,Expense,416267,395119
+2025-09-01,FY2026,6,Sep,Panels,Overheads,Expense,649899,642119
+2025-09-01,FY2026,6,Sep,Services,Net sales,Revenue,7060395,7521246
+2025-09-01,FY2026,6,Sep,Services,Materials,Expense,1482683,1560932
+2025-09-01,FY2026,6,Sep,Services,Payroll,Expense,2694841,2722534
+2025-09-01,FY2026,6,Sep,Services,Freight,Expense,617250,667945
+2025-09-01,FY2026,6,Sep,Services,Energy,Expense,82785,85696
+2025-09-01,FY2026,6,Sep,Services,Overheads,Expense,689161,703231
+2025-10-01,FY2026,7,Oct,Transformers,Net sales,Revenue,20645835,18836547
+2025-10-01,FY2026,7,Oct,Transformers,Materials,Expense,11664897,12098555
+2025-10-01,FY2026,7,Oct,Transformers,Payroll,Expense,2474349,2421716
+2025-10-01,FY2026,7,Oct,Transformers,Freight,Expense,864599,810850
+2025-10-01,FY2026,7,Oct,Transformers,Energy,Expense,919592,985801
+2025-10-01,FY2026,7,Oct,Transformers,Overheads,Expense,1351039,1307898
+2025-10-01,FY2026,7,Oct,Switchgear,Net sales,Revenue,15131730,15529458
+2025-10-01,FY2026,7,Oct,Switchgear,Materials,Expense,7868500,7890257
+2025-10-01,FY2026,7,Oct,Switchgear,Payroll,Expense,2270559,2251535
+2025-10-01,FY2026,7,Oct,Switchgear,Freight,Expense,588419,606692
+2025-10-01,FY2026,7,Oct,Switchgear,Energy,Expense,554167,634351
+2025-10-01,FY2026,7,Oct,Switchgear,Overheads,Expense,1152773,1145666
+2025-10-01,FY2026,7,Oct,Panels,Net sales,Revenue,10002330,9167801
+2025-10-01,FY2026,7,Oct,Panels,Materials,Expense,5451270,4922400
+2025-10-01,FY2026,7,Oct,Panels,Payroll,Expense,1539862,1582621
+2025-10-01,FY2026,7,Oct,Panels,Freight,Expense,468740,536954
+2025-10-01,FY2026,7,Oct,Panels,Energy,Expense,405915,393709
+2025-10-01,FY2026,7,Oct,Panels,Overheads,Expense,644772,641592
+2025-10-01,FY2026,7,Oct,Services,Net sales,Revenue,6796455,7385105
+2025-10-01,FY2026,7,Oct,Services,Materials,Expense,1427256,1547510
+2025-10-01,FY2026,7,Oct,Services,Payroll,Expense,2682013,2631241
+2025-10-01,FY2026,7,Oct,Services,Freight,Expense,596346,642369
+2025-10-01,FY2026,7,Oct,Services,Energy,Expense,80726,84052
+2025-10-01,FY2026,7,Oct,Services,Overheads,Expense,683723,682481
+2025-11-01,FY2026,8,Nov,Transformers,Net sales,Revenue,17839605,16884265
+2025-11-01,FY2026,8,Nov,Transformers,Materials,Expense,10079377,10332803
+2025-11-01,FY2026,8,Nov,Transformers,Payroll,Expense,2432929,2431194
+2025-11-01,FY2026,8,Nov,Transformers,Freight,Expense,758524,733962
+2025-11-01,FY2026,8,Nov,Transformers,Energy,Expense,837509,896789
+2025-11-01,FY2026,8,Nov,Transformers,Overheads,Expense,1313436,1314656
+2025-11-01,FY2026,8,Nov,Switchgear,Net sales,Revenue,13074990,14036423
+2025-11-01,FY2026,8,Nov,Switchgear,Materials,Expense,6798995,7234696
+2025-11-01,FY2026,8,Nov,Switchgear,Payroll,Expense,2232550,2241213
+2025-11-01,FY2026,8,Nov,Switchgear,Freight,Expense,516227,562307
+2025-11-01,FY2026,8,Nov,Switchgear,Energy,Expense,504702,589663
+2025-11-01,FY2026,8,Nov,Switchgear,Overheads,Expense,1120688,1114268
+2025-11-01,FY2026,8,Nov,Panels,Net sales,Revenue,8642790,7420513
+2025-11-01,FY2026,8,Nov,Panels,Materials,Expense,4710321,4034413
+2025-11-01,FY2026,8,Nov,Panels,Payroll,Expense,1514085,1569603
+2025-11-01,FY2026,8,Nov,Panels,Freight,Expense,411232,516490
+2025-11-01,FY2026,8,Nov,Panels,Energy,Expense,369683,329073
+2025-11-01,FY2026,8,Nov,Panels,Overheads,Expense,626826,591105
+2025-11-01,FY2026,8,Nov,Services,Net sales,Revenue,5872665,6392307
+2025-11-01,FY2026,8,Nov,Services,Materials,Expense,1233260,1332853
+2025-11-01,FY2026,8,Nov,Services,Payroll,Expense,2637117,2587041
+2025-11-01,FY2026,8,Nov,Services,Freight,Expense,523182,575385
+2025-11-01,FY2026,8,Nov,Services,Energy,Expense,73520,77885
+2025-11-01,FY2026,8,Nov,Services,Overheads,Expense,664693,669734
+2025-12-01,FY2026,9,Dec,Transformers,Net sales,Revenue,21648060,20213463
+2025-12-01,FY2026,9,Dec,Transformers,Materials,Expense,12231154,12048183
+2025-12-01,FY2026,9,Dec,Transformers,Payroll,Expense,2489142,2501431
+2025-12-01,FY2026,9,Dec,Transformers,Freight,Expense,902484,833856
+2025-12-01,FY2026,9,Dec,Transformers,Energy,Expense,948907,1018198
+2025-12-01,FY2026,9,Dec,Transformers,Overheads,Expense,1364469,1318640
+2025-12-01,FY2026,9,Dec,Switchgear,Net sales,Revenue,15866280,16310593
+2025-12-01,FY2026,9,Dec,Switchgear,Materials,Expense,8250466,8346253
+2025-12-01,FY2026,9,Dec,Switchgear,Payroll,Expense,2284133,2336028
+2025-12-01,FY2026,9,Dec,Switchgear,Freight,Expense,614201,619415
+2025-12-01,FY2026,9,Dec,Switchgear,Energy,Expense,571832,655256
+2025-12-01,FY2026,9,Dec,Switchgear,Overheads,Expense,1164232,1178030
+2025-12-01,FY2026,9,Dec,Panels,Net sales,Revenue,10487880,9056474
+2025-12-01,FY2026,9,Dec,Panels,Materials,Expense,5715895,4941413
+2025-12-01,FY2026,9,Dec,Panels,Payroll,Expense,1549068,1587341
+2025-12-01,FY2026,9,Dec,Panels,Freight,Expense,489279,613104
+2025-12-01,FY2026,9,Dec,Panels,Energy,Expense,418855,381370
+2025-12-01,FY2026,9,Dec,Panels,Overheads,Expense,651181,627949
+2025-12-01,FY2026,9,Dec,Services,Net sales,Revenue,7126380,7588744
+2025-12-01,FY2026,9,Dec,Services,Materials,Expense,1496540,1588079
+2025-12-01,FY2026,9,Dec,Services,Payroll,Expense,2698047,2710074
+2025-12-01,FY2026,9,Dec,Services,Freight,Expense,622476,669981
+2025-12-01,FY2026,9,Dec,Services,Energy,Expense,83299,87674
+2025-12-01,FY2026,9,Dec,Services,Overheads,Expense,690520,690949
+2026-01-01,FY2026,10,Jan,Transformers,Net sales,Revenue,19844055,18429120
+2026-01-01,FY2026,10,Jan,Transformers,Materials,Expense,11211891,10907853
+2026-01-01,FY2026,10,Jan,Transformers,Payroll,Expense,2462515,2494064
+2026-01-01,FY2026,10,Jan,Transformers,Freight,Expense,834292,780469
+2026-01-01,FY2026,10,Jan,Transformers,Energy,Expense,896139,948465
+2026-01-01,FY2026,10,Jan,Transformers,Overheads,Expense,1340296,1339548
+2026-01-01,FY2026,10,Jan,Switchgear,Net sales,Revenue,14544090,15126792
+2026-01-01,FY2026,10,Jan,Switchgear,Materials,Expense,7562927,7667235
+2026-01-01,FY2026,10,Jan,Switchgear,Payroll,Expense,2259699,2255470
+2026-01-01,FY2026,10,Jan,Switchgear,Freight,Expense,567792,597916
+2026-01-01,FY2026,10,Jan,Switchgear,Energy,Expense,540034,603240
+2026-01-01,FY2026,10,Jan,Switchgear,Overheads,Expense,1143606,1165154
+2026-01-01,FY2026,10,Jan,Panels,Net sales,Revenue,9613890,8770757
+2026-01-01,FY2026,10,Jan,Panels,Materials,Expense,5239570,4895194
+2026-01-01,FY2026,10,Jan,Panels,Payroll,Expense,1532497,1616057
+2026-01-01,FY2026,10,Jan,Panels,Freight,Expense,452309,586234
+2026-01-01,FY2026,10,Jan,Panels,Energy,Expense,395563,381128
+2026-01-01,FY2026,10,Jan,Panels,Overheads,Expense,639644,618184
+2026-01-01,FY2026,10,Jan,Services,Net sales,Revenue,6532515,6994506
+2026-01-01,FY2026,10,Jan,Services,Materials,Expense,1371828,1479417
+2026-01-01,FY2026,10,Jan,Services,Payroll,Expense,2669186,2664245
+2026-01-01,FY2026,10,Jan,Services,Freight,Expense,575442,619020
+2026-01-01,FY2026,10,Jan,Services,Energy,Expense,78667,82850
+2026-01-01,FY2026,10,Jan,Services,Overheads,Expense,678286,695955
+2026-02-01,FY2026,11,Feb,Transformers,Net sales,Revenue,21247170,20382306
+2026-02-01,FY2026,11,Feb,Transformers,Materials,Expense,12004651,12438393
+2026-02-01,FY2026,11,Feb,Transformers,Payroll,Expense,2483225,2452292
+2026-02-01,FY2026,11,Feb,Transformers,Freight,Expense,887330,854173
+2026-02-01,FY2026,11,Feb,Transformers,Energy,Expense,937181,1000079
+2026-02-01,FY2026,11,Feb,Transformers,Overheads,Expense,1359097,1344265
+2026-02-01,FY2026,11,Feb,Switchgear,Net sales,Revenue,15572460,16376770
+2026-02-01,FY2026,11,Feb,Switchgear,Materials,Expense,8097679,8274440
+2026-02-01,FY2026,11,Feb,Switchgear,Payroll,Expense,2278703,2272005
+2026-02-01,FY2026,11,Feb,Switchgear,Freight,Expense,603888,627777
+2026-02-01,FY2026,11,Feb,Switchgear,Energy,Expense,564766,644207
+2026-02-01,FY2026,11,Feb,Switchgear,Overheads,Expense,1159649,1153730
+2026-02-01,FY2026,11,Feb,Panels,Net sales,Revenue,10293660,9650158
+2026-02-01,FY2026,11,Feb,Panels,Materials,Expense,5610045,5292713
+2026-02-01,FY2026,11,Feb,Panels,Payroll,Expense,1545385,1619410
+2026-02-01,FY2026,11,Feb,Panels,Freight,Expense,481064,569795
+2026-02-01,FY2026,11,Feb,Panels,Energy,Expense,413679,403610
+2026-02-01,FY2026,11,Feb,Panels,Overheads,Expense,648617,643777
+2026-02-01,FY2026,11,Feb,Services,Net sales,Revenue,6994410,7291936
+2026-02-01,FY2026,11,Feb,Services,Materials,Expense,1468826,1539397
+2026-02-01,FY2026,11,Feb,Services,Payroll,Expense,2691634,2691926
+2026-02-01,FY2026,11,Feb,Services,Freight,Expense,612024,643361
+2026-02-01,FY2026,11,Feb,Services,Energy,Expense,82270,83891
+2026-02-01,FY2026,11,Feb,Services,Overheads,Expense,687801,675205
+2026-03-01,FY2026,12,Mar,Transformers,Net sales,Revenue,26859630,26246562
+2026-03-01,FY2026,12,Mar,Transformers,Materials,Expense,15175691,15658458
+2026-03-01,FY2026,12,Mar,Transformers,Payroll,Expense,2566065,2618152
+2026-03-01,FY2026,12,Mar,Transformers,Freight,Expense,1099481,1096741
+2026-03-01,FY2026,12,Mar,Transformers,Energy,Expense,1101345,1194045
+2026-03-01,FY2026,12,Mar,Transformers,Overheads,Expense,1434304,1393863
+2026-03-01,FY2026,12,Mar,Switchgear,Net sales,Revenue,19685940,20961871
+2026-03-01,FY2026,12,Mar,Switchgear,Materials,Expense,10236689,10708278
+2026-03-01,FY2026,12,Mar,Switchgear,Payroll,Expense,2354720,2404669
+2026-03-01,FY2026,12,Mar,Switchgear,Freight,Expense,748271,792658
+2026-03-01,FY2026,12,Mar,Switchgear,Energy,Expense,663695,768389
+2026-03-01,FY2026,12,Mar,Switchgear,Overheads,Expense,1223819,1228060
+2026-03-01,FY2026,12,Mar,Panels,Net sales,Revenue,13012740,12452959
+2026-03-01,FY2026,12,Mar,Panels,Materials,Expense,7091943,6770752
+2026-03-01,FY2026,12,Mar,Panels,Payroll,Expense,1596939,1664197
+2026-03-01,FY2026,12,Mar,Panels,Freight,Expense,596081,719263
+2026-03-01,FY2026,12,Mar,Panels,Energy,Expense,486142,469899
+2026-03-01,FY2026,12,Mar,Panels,Overheads,Expense,684509,684535
+2026-03-01,FY2026,12,Mar,Services,Net sales,Revenue,8841990,9622813
+2026-03-01,FY2026,12,Mar,Services,Materials,Expense,1856818,2000022
+2026-03-01,FY2026,12,Mar,Services,Payroll,Expense,2781426,2733955
+2026-03-01,FY2026,12,Mar,Services,Freight,Expense,758352,814770
+2026-03-01,FY2026,12,Mar,Services,Energy,Expense,96681,100722
+2026-03-01,FY2026,12,Mar,Services,Overheads,Expense,725861,718105
